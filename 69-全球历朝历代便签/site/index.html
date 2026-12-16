@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>全球疆域演变 · 前 1600 — 1911</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+<!-- 左上角留空：这里什么都不放，是明确的设计要求 -->
+<header class="hud">
+  <div class="hud-right">
+    <div class="title">全球疆域演变</div>
+    <div class="sub">编年体 · 前 1600 — 1911</div>
+    <div class="year" id="year">前 1600</div>
+  </div>
+</header>
+
+<main id="stage">
+  <video id="film" muted playsinline preload="auto"></video>
+  <div class="fallback" id="fallback">
+    <p>视频尚未生成。</p>
+    <p class="dim">在项目根目录运行 <code>python src/worldfilm.py</code>，再把
+      <code>out/全球疆域演变.mp4</code> 放到 <code>site/</code> 下，或直接改
+      <code>app.js</code> 里的 <code>VIDEO_SRC</code>。</p>
+  </div>
+</main>
+
+<footer class="dock">
+  <div class="rows">
+    <div class="row">
+      <span class="tag cn">中 国</span>
+      <span class="txt" id="cn">商（郑州、偃师）</span>
+    </div>
+    <div class="row">
+      <span class="tag wd">全 球</span>
+      <span class="txt" id="wd">埃及新王国开始；赫梯兴起</span>
+    </div>
+  </div>
+
+  <div class="scrub">
+    <div class="chapters" id="chapters"></div>
+    <input id="slider" type="range" min="0" max="1000" value="0" step="1"
+           aria-label="拖动查看年代">
+    <div class="ticks" id="ticks"></div>
+  </div>
+
+  <div class="ctrl">
+    <button id="play" aria-label="播放/暂停">▶</button>
+    <span class="clock"><span id="clock">0:00</span> / <span id="total">15:00</span></span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

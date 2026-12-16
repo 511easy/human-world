@@ -1,0 +1,16 @@
+# 中间产物，全部可由 src/ 重新生成
+.build/
+
+__pycache__/
+*.pyc
+
+# 分轨 wav：每条 105 MB，靠 `python src/render_real.py` 重建
+out/stem-*.wav
+
+# 成品 wav：105.8 MB，超过 GitHub **硬上限 100 MB**（实测被 pre-receive 拒绝：
+#   "File ... is 100.94 MB; this exceeds GitHub's file size limit of 100.00 MB"
+# 本地保留，不进仓库。发布用 m4a / mp3（9.4 MB / 12 MB）即可。
+out/*.wav
+
+# 中间版本留档：同样超限
+out/*-留档.*

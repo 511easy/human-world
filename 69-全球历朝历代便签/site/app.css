@@ -1,0 +1,160 @@
+/* 视觉沿用影片那一套：深色纸纹、宋体标题、黑体数据、朱（中国）/ 石青（全球）。
+   不换 Tailwind 默认灰蓝 —— 那会把"档案"降成"模板"。 */
+
+:root{
+  --bg:#0d0c0b;
+  --paper:#e8dcc4;
+  --dim:#968f82;
+  --faint:#58544e;
+  --red:#b03a2a;
+  --red-lit:#d88c7a;
+  --stone:#4a80a6;
+  --stone-lit:#78a6c6;
+  --gold:#c69a3e;
+}
+
+*{box-sizing:border-box}
+
+html,body{
+  margin:0;height:100%;
+  background:var(--bg);color:var(--paper);
+  font-family:"Noto Sans CJK SC","Hiragino Sans GB","PingFang SC",system-ui,sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+
+body{
+  display:grid;
+  grid-template-rows:auto 1fr auto;
+  min-height:100dvh;
+}
+
+/* ---------------------------------------------- HUD
+   左上角刻意留空（用户从第一条消息起就要求）。
+   所有 HUD 都靠右。 */
+.hud{
+  padding:18px 28px 6px;
+  display:flex;justify-content:flex-end;
+  pointer-events:none;
+}
+.hud-right{text-align:right}
+.title{
+  font-family:"Noto Serif CJK SC","Songti SC",serif;
+  font-weight:700;font-size:20px;letter-spacing:.18em;
+}
+.sub{
+  font-size:12px;color:var(--faint);letter-spacing:.1em;margin-top:4px;
+}
+.year{
+  font-size:clamp(30px,4.6vw,56px);
+  font-weight:500;line-height:1.05;margin-top:10px;
+  font-variant-numeric:tabular-nums;
+}
+
+/* ---------------------------------------------- 舞台 */
+#stage{
+  position:relative;
+  display:grid;place-items:center;
+  overflow:hidden;
+  min-height:0;
+}
+#film{
+  width:100%;height:100%;
+  object-fit:contain;
+  background:var(--bg);
+  display:block;
+}
+.fallback{
+  position:absolute;inset:0;
+  display:none;place-content:center;text-align:center;
+  padding:24px;gap:10px;
+  background:var(--bg);
+}
+.fallback.on{display:grid}
+.fallback p{margin:0;font-size:15px}
+.fallback .dim{color:var(--faint);font-size:13px;line-height:1.7;max-width:44em}
+.fallback code{
+  background:#1a1917;border:1px solid #2a2825;border-radius:4px;
+  padding:1px 5px;font-size:12px;
+}
+
+/* ---------------------------------------------- 底部控制台 */
+.dock{
+  padding:12px 28px 18px;
+  border-top:1px solid #1e1d1a;
+  background:linear-gradient(#0d0c0b,#0a0908);
+}
+
+.rows{display:grid;gap:6px;margin-bottom:12px}
+.row{display:flex;align-items:baseline;gap:10px;min-width:0}
+.tag{
+  flex:0 0 auto;font-size:12px;letter-spacing:.16em;
+  padding:2px 0 2px 9px;border-left:3px solid;
+}
+.tag.cn{color:var(--red-lit);border-color:var(--red)}
+.tag.wd{color:var(--stone-lit);border-color:var(--stone)}
+.txt{
+  font-family:"Noto Serif CJK SC","Songti SC",serif;
+  font-size:16px;line-height:1.5;
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+}
+
+/* 时间轴：影片底部那条八段进度条的同构版本，做成可拖的 */
+.scrub{position:relative;margin-bottom:10px}
+.chapters{
+  display:flex;gap:6px;height:4px;margin-bottom:8px;
+}
+.chapters i{
+  flex:1;height:100%;background:#2e2c29;border-radius:1px;
+  transition:background .25s;
+}
+.chapters i.done{background:#5a2c26}
+.chapters i.cur{background:var(--gold)}
+
+#slider{
+  -webkit-appearance:none;appearance:none;
+  width:100%;height:26px;background:transparent;cursor:grab;
+  margin:0;
+}
+#slider:active{cursor:grabbing}
+#slider::-webkit-slider-runnable-track{
+  height:2px;background:#2e2c29;
+}
+#slider::-webkit-slider-thumb{
+  -webkit-appearance:none;appearance:none;
+  width:14px;height:14px;border-radius:50%;
+  background:var(--paper);
+  box-shadow:0 0 0 3px rgba(232,220,196,.12);
+  margin-top:-6px;
+}
+#slider::-moz-range-track{height:2px;background:#2e2c29}
+#slider::-moz-range-thumb{
+  width:14px;height:14px;border:0;border-radius:50%;
+  background:var(--paper);
+}
+
+.ticks{
+  display:flex;justify-content:space-between;
+  font-size:11px;color:var(--faint);
+  font-variant-numeric:tabular-nums;
+  margin-top:2px;
+}
+
+.ctrl{display:flex;align-items:center;gap:14px}
+#play{
+  width:38px;height:38px;border-radius:50%;
+  border:1px solid #2e2c29;background:#141312;color:var(--paper);
+  font-size:14px;cursor:pointer;line-height:1;
+  transition:border-color .2s,background .2s;
+}
+#play:hover{border-color:#4a4640;background:#1a1917}
+.clock{
+  font-size:12px;color:var(--faint);
+  font-variant-numeric:tabular-nums;letter-spacing:.04em;
+}
+
+@media (max-width:640px){
+  .hud{padding:12px 16px 4px}
+  .dock{padding:10px 16px 14px}
+  .txt{font-size:14px}
+  .title{font-size:16px}
+}

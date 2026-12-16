@@ -1,0 +1,1925 @@
+{
+ "great-wall": {
+  "query": "Mutianyu Great Wall",
+  "error": null,
+  "cands": [
+   {
+    "title": "File:67016-The-Great-Wall, Mutianyu.jpg",
+    "w": 3000,
+    "h": 2003,
+    "lic": "CC BY 2.0",
+    "artist": "xiquinhosilva",
+    "page": "https://commons.wikimedia.org/wiki/File:67016-The-Great-Wall,_Mutianyu.jpg"
+   },
+   {
+    "title": "File:67052-The-Great-Wall, Mutianyu.jpg",
+    "w": 3000,
+    "h": 2003,
+    "lic": "CC BY 2.0",
+    "artist": "xiquinhosilva",
+    "page": "https://commons.wikimedia.org/wiki/File:67052-The-Great-Wall,_Mutianyu.jpg"
+   },
+   {
+    "title": "File:67054-The-Great-Wall, Mutianyu.jpg",
+    "w": 3000,
+    "h": 2003,
+    "lic": "CC BY 2.0",
+    "artist": "xiquinhosilva",
+    "page": "https://commons.wikimedia.org/wiki/File:67054-The-Great-Wall,_Mutianyu.jpg"
+   },
+   {
+    "title": "File:67058-The-Great-Wall, Mutianyu.jpg",
+    "w": 3000,
+    "h": 2003,
+    "lic": "CC BY 2.0",
+    "artist": "xiquinhosilva",
+    "page": "https://commons.wikimedia.org/wiki/File:67058-The-Great-Wall,_Mutianyu.jpg"
+   },
+   {
+    "title": "File:Great Wall Mutianyu - Map.jpg",
+    "w": 3892,
+    "h": 2560,
+    "lic": "CC BY-SA 4.0",
+    "artist": "HajoSchroeterNaumann",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Wall_Mutianyu_-_Map.jpg"
+   },
+   {
+    "title": "File:Great Wall of China at Mutianyu in November 2016.jpg",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Another Believer",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Wall_of_China_at_Mutianyu_in_November_2016.jpg"
+   },
+   {
+    "title": "File:Great Wall of China at Mutianyu in November 2016 13.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Another Believer",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Wall_of_China_at_Mutianyu_in_November_2016_13.jpg"
+   },
+   {
+    "title": "File:Great Wall of China at Mutianyu in November 2016 18.jpg",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Another Believer",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Wall_of_China_at_Mutianyu_in_November_2016_18.jpg"
+   }
+  ]
+ },
+ "forbidden-city": {
+  "query": "Forbidden City Hall of Supreme Harmony",
+  "error": null,
+  "cands": [
+   {
+    "title": "File:2015-03-15 Hall of Supreme Harmony (Forbidden City).jpg",
+    "w": 6000,
+    "h": 3375,
+    "lic": "CC BY-SA 2.0",
+    "artist": "Perry Li",
+    "page": "https://commons.wikimedia.org/wiki/File:2015-03-15_Hall_of_Supreme_Harmony_(Forbidden_City).jpg"
+   },
+   {
+    "title": "File:Beijing China Forbidden-City-03.jpg",
+    "w": 4272,
+    "h": 2848,
+    "lic": "CC BY-SA 3.0",
+    "artist": "CEphoto, Uwe Aranas",
+    "page": "https://commons.wikimedia.org/wiki/File:Beijing_China_Forbidden-City-03.jpg"
+   },
+   {
+    "title": "File:Forbidden City Beijing (3019178959).jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY 2.0",
+    "artist": "Dave Proffer",
+    "page": "https://commons.wikimedia.org/wiki/File:Forbidden_City_Beijing_(3019178959).jpg"
+   },
+   {
+    "title": "File:Hall of Supreme Harmony, Forbidden City, Beijing, with tourists.jpg",
+    "w": 6048,
+    "h": 4032,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Daniel Case",
+    "page": "https://commons.wikimedia.org/wiki/File:Hall_of_Supreme_Harmony,_Forbidden_City,_Beijing,_with_tourists.jpg"
+   },
+   {
+    "title": "File:Hall of Supreme Harmony, Forbidden City, Beijing, with tourists 2.jpg",
+    "w": 5952,
+    "h": 3917,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Daniel Case",
+    "page": "https://commons.wikimedia.org/wiki/File:Hall_of_Supreme_Harmony,_Forbidden_City,_Beijing,_with_tourists_2.jpg"
+   },
+   {
+    "title": "File:Hall of Supreme Harmony, Forbidden City, from southeast.jpg",
+    "w": 6048,
+    "h": 3402,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Daniel Case",
+    "page": "https://commons.wikimedia.org/wiki/File:Hall_of_Supreme_Harmony,_Forbidden_City,_from_southeast.jpg"
+   },
+   {
+    "title": "File:Hall of Supreme Harmony (20220218131450).jpg",
+    "w": 6979,
+    "h": 4653,
+    "lic": "CC BY-SA 4.0",
+    "artist": "N509FZ",
+    "page": "https://commons.wikimedia.org/wiki/File:Hall_of_Supreme_Harmony_(20220218131450).jpg"
+   },
+   {
+    "title": "File:Hall of Supreme Harmony (20220218131855).jpg",
+    "w": 6821,
+    "h": 4547,
+    "lic": "CC BY-SA 4.0",
+    "artist": "N509FZ",
+    "page": "https://commons.wikimedia.org/wiki/File:Hall_of_Supreme_Harmony_(20220218131855).jpg"
+   }
+  ]
+ },
+ "fuji": {
+  "query": "Mount Fuji Kawaguchiko reflection",
+  "error": null,
+  "cands": [
+   {
+    "title": "File:Kawaguchiko, Part II - Kawaguchiko6805.jpg",
+    "w": 5407,
+    "h": 2997,
+    "lic": "CC0",
+    "artist": "lumoplank",
+    "page": "https://commons.wikimedia.org/wiki/File:Kawaguchiko,_Part_II_-_Kawaguchiko6805.jpg"
+   },
+   {
+    "title": "File:Kawaguchiko & Fuji, Japan (48852139947).jpg",
+    "w": 5676,
+    "h": 3784,
+    "lic": "CC BY-SA 2.0",
+    "artist": "dconvertini",
+    "page": "https://commons.wikimedia.org/wiki/File:Kawaguchiko_%26_Fuji,_Japan_(48852139947).jpg"
+   },
+   {
+    "title": "File:Mount Fuji 2013-11-13 (10863193853).jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY 2.0",
+    "artist": "Guilhem Vellut from Annecy, France",
+    "page": "https://commons.wikimedia.org/wiki/File:Mount_Fuji_2013-11-13_(10863193853).jpg"
+   },
+   {
+    "title": "File:Mt.Fuji as seen from the Kawaguchiko tour boat 20161026.jpg",
+    "w": 3264,
+    "h": 1836,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Kounoichi",
+    "page": "https://commons.wikimedia.org/wiki/File:Mt.Fuji_as_seen_from_the_Kawaguchiko_tour_boat_20161026.jpg"
+   },
+   {
+    "title": "File:富士山, 河口湖, 山梨縣, 日本, ふじさん, かわぐちこ, 山梨県, やまなしけん, にっぽん, にほん, Mount Fuji, Fujisan, Lake Kawaguchi, Kawaguchiko, Yamanashi, Japan, Nippon, Nihon (22707796422).jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 2.0",
+    "artist": "bryan...",
+    "page": "https://commons.wikimedia.org/wiki/File:%E5%AF%8C%E5%A3%AB%E5%B1%B1,_%E6%B2%B3%E5%8F%A3%E6%B9%96,_%E5%B1%B1%E6%A2%A8%E7%B8%A3,_%E6%97%A5%E6%9C%AC,_%E3%81%B5%E3%81%98%E3%81%95%E3%82%93,_%E3%81%8B%E3%82%8F%E3%81%90%E3%81%A1%E3%81%93,_%E5%B1%B1%E6%A2%A8%E7%9C%8C,_%E3%82%84%E3%81%BE%E3%81%AA%E3%81%97%E3%81%91%E3%82%93,_%E3%81%AB%E3%81%A3%E3%81%BD%E3%82%93,_%E3%81%AB%E3%81%BB%E3%82%93,_Mount_Fuji,_Fujisan,_Lake_Kawaguchi,_Kawaguchiko,_Yamanashi,_Japan,_Nippon,_Nihon_(22707796422).jpg"
+   }
+  ]
+ },
+ "kinkakuji": {
+  "query": "Kinkaku-ji Golden Pavilion Kyoto",
+  "error": null,
+  "cands": [
+   {
+    "title": "File:Artificial island with pine trees next to the Golden Pavilion, Kinkaku-ji, Kyoto, 2016.jpg",
+    "w": 5888,
+    "h": 3915,
+    "lic": "CC0",
+    "artist": "DimiTalen",
+    "page": "https://commons.wikimedia.org/wiki/File:Artificial_island_with_pine_trees_next_to_the_Golden_Pavilion,_Kinkaku-ji,_Kyoto,_2016.jpg"
+   },
+   {
+    "title": "File:Golden Pavilion, Kinkaku-ji, Kyoto, 20240820 1522 5125.jpg",
+    "w": 4602,
+    "h": 3072,
+    "lic": "CC BY 4.0",
+    "artist": "Jakub Hałun",
+    "page": "https://commons.wikimedia.org/wiki/File:Golden_Pavilion,_Kinkaku-ji,_Kyoto,_20240820_1522_5125.jpg"
+   },
+   {
+    "title": "File:Golden Pavilion, Kinkaku-ji, Kyoto, 20240820 1530 5140.jpg",
+    "w": 4653,
+    "h": 3106,
+    "lic": "CC BY 4.0",
+    "artist": "Jakub Hałun",
+    "page": "https://commons.wikimedia.org/wiki/File:Golden_Pavilion,_Kinkaku-ji,_Kyoto,_20240820_1530_5140.jpg"
+   },
+   {
+    "title": "File:Golden Pavilion (Kinkaku) 20260921a.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "artist": "掬茶",
+    "page": "https://commons.wikimedia.org/wiki/File:Golden_Pavilion_(Kinkaku)_20260921a.jpg"
+   },
+   {
+    "title": "File:Golden Pavilion (Kinkaku) 20260921b.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "artist": "掬茶",
+    "page": "https://commons.wikimedia.org/wiki/File:Golden_Pavilion_(Kinkaku)_20260921b.jpg"
+   },
+   {
+    "title": "File:Golden Pavilion (Kinkaku) 20260921c.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "artist": "掬茶",
+    "page": "https://commons.wikimedia.org/wiki/File:Golden_Pavilion_(Kinkaku)_20260921c.jpg"
+   },
+   {
+    "title": "File:Golden Pavilion (Kinkaku) 20260921d.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "artist": "掬茶",
+    "page": "https://commons.wikimedia.org/wiki/File:Golden_Pavilion_(Kinkaku)_20260921d.jpg"
+   },
+   {
+    "title": "File:Golden Pavilion Kinkaku-ji 2024.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Nacaru",
+    "page": "https://commons.wikimedia.org/wiki/File:Golden_Pavilion_Kinkaku-ji_2024.jpg"
+   }
+  ]
+ },
+ "angkor": {
+  "query": "Angkor Wat reflection pond sunrise",
+  "error": null,
+  "cands": [
+   {
+    "title": "File:Angkor Wat at sunrise 3.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Christophe95",
+    "page": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_at_sunrise_3.jpg"
+   },
+   {
+    "title": "File:Angkor Wat (129412079).jpeg",
+    "w": 2048,
+    "h": 1365,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Kumiko Nakashima",
+    "page": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_(129412079).jpeg"
+   },
+   {
+    "title": "File:A sweeping panorama of the Angkor Wat (pre-) sunrise scene (50232886447).jpg",
+    "w": 2000,
+    "h": 1500,
+    "lic": "CC BY 2.0",
+    "artist": "shankar s. from Poona (pune), India, India",
+    "page": "https://commons.wikimedia.org/wiki/File:A_sweeping_panorama_of_the_Angkor_Wat_(pre-)_sunrise_scene_(50232886447).jpg"
+   }
+  ]
+ },
+ "borobudur": {
+  "query": "Borobudur stupas sunrise",
+  "error": null,
+  "cands": [
+   {
+    "title": "File:Borobudur-Temple-Park Indonesia Stupas-of-Borobudur-02.jpg",
+    "w": 5760,
+    "h": 3840,
+    "lic": "CC BY-SA 3.0",
+    "artist": "CEphoto, Uwe Aranas",
+    "page": "https://commons.wikimedia.org/wiki/File:Borobudur-Temple-Park_Indonesia_Stupas-of-Borobudur-02.jpg"
+   },
+   {
+    "title": "File:Borobudur-Temple-Park Indonesia Stupas-of-Borobudur-04.jpg",
+    "w": 4757,
+    "h": 3398,
+    "lic": "CC BY-SA 3.0",
+    "artist": "CEphoto, Uwe Aranas",
+    "page": "https://commons.wikimedia.org/wiki/File:Borobudur-Temple-Park_Indonesia_Stupas-of-Borobudur-04.jpg"
+   },
+   {
+    "title": "File:Borobudur-Temple-Park Indonesia Stupas-of-Borobudur-05.jpg",
+    "w": 5403,
+    "h": 3602,
+    "lic": "CC BY-SA 3.0",
+    "artist": "CEphoto, Uwe Aranas",
+    "page": "https://commons.wikimedia.org/wiki/File:Borobudur-Temple-Park_Indonesia_Stupas-of-Borobudur-05.jpg"
+   },
+   {
+    "title": "File:Borobudur Sunrise 2012-01-05.jpg",
+    "w": 4288,
+    "h": 2803,
+    "lic": "CC BY 2.0",
+    "artist": "Justine Hong",
+    "page": "https://commons.wikimedia.org/wiki/File:Borobudur_Sunrise_2012-01-05.jpg"
+   },
+   {
+    "title": "File:Borobudur Sunrise and Stupa 2009-06-30.jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 2.0",
+    "artist": "F Mira",
+    "page": "https://commons.wikimedia.org/wiki/File:Borobudur_Sunrise_and_Stupa_2009-06-30.jpg"
+   }
+  ]
+ },
+ "taj": {
+  "query": "Taj Mahal front view",
+  "error": null,
+  "cands": [
+   {
+    "title": "File:Front view of Taj Mahal, Agra.jpg",
+    "w": 4216,
+    "h": 2354,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Garvita.k",
+    "page": "https://commons.wikimedia.org/wiki/File:Front_view_of_Taj_Mahal,_Agra.jpg"
+   },
+   {
+    "title": "File:Gezicht op de Taj Mahal in Agra Agra-Taj-Mahal front view (titel op object), RP-F-F02432.jpg",
+    "w": 6856,
+    "h": 5164,
+    "lic": "CC0",
+    "artist": "Rijksmuseum",
+    "page": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_Taj_Mahal_in_Agra_Agra-Taj-Mahal_front_view_(titel_op_object),_RP-F-F02432.jpg"
+   },
+   {
+    "title": "File:Right view of Taj Mahal from front 2.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Nabeel Ahmed Siddique",
+    "page": "https://commons.wikimedia.org/wiki/File:Right_view_of_Taj_Mahal_from_front_2.jpg"
+   },
+   {
+    "title": "File:THE TAJ MAHAL front view.JPG",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Naqeeb",
+    "page": "https://commons.wikimedia.org/wiki/File:THE_TAJ_MAHAL_front_view.JPG"
+   },
+   {
+    "title": "File:Taj Mahal, Agra, India.jpg",
+    "w": 3840,
+    "h": 2525,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Yann (talk)",
+    "page": "https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India.jpg"
+   },
+   {
+    "title": "File:Taj Mahal, Agra, India edit2.jpg",
+    "w": 3840,
+    "h": 2525,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Yann; edited by King of Hearts",
+    "page": "https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India_edit2.jpg"
+   },
+   {
+    "title": "File:Taj Mahal, Agra, India edit3.jpg",
+    "w": 3144,
+    "h": 2173,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Taj_Mahal,_Agra,_India_edit2.jpg: Yann; edited by King of Hearts\nderivative work: Jbarta (",
+    "page": "https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India_edit3.jpg"
+   },
+   {
+    "title": "File:Taj Mahal (Edited).jpeg",
+    "w": 3840,
+    "h": 2525,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Yann; edited by Jim Carter",
+    "page": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_(Edited).jpeg"
+   }
+  ]
+ },
+ "halong": {
+  "query": "Ha Long Bay limestone karst",
+  "error": null,
+  "cands": [
+   {
+    "title": "File:Bai Tu Long Bay.jpeg",
+    "w": 5358,
+    "h": 3572,
+    "lic": "Public domain",
+    "artist": "NASA Earth Observatory images by Joshua Stevens, using Landsat data from the U.S. Geologic",
+    "page": "https://commons.wikimedia.org/wiki/File:Bai_Tu_Long_Bay.jpeg"
+   },
+   {
+    "title": "File:HALONG BAY .jpg",
+    "w": 11594,
+    "h": 5222,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Trideep Dutta Photography",
+    "page": "https://commons.wikimedia.org/wiki/File:HALONG_BAY_.jpg"
+   },
+   {
+    "title": "File:Ha Long Bay - Halong1407.jpg",
+    "w": 4856,
+    "h": 3238,
+    "lic": "CC0",
+    "artist": "lumoplank",
+    "page": "https://commons.wikimedia.org/wiki/File:Ha_Long_Bay_-_Halong1407.jpg"
+   },
+   {
+    "title": "File:Ha Long Bay - Halong1419.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC0",
+    "artist": "lumoplank",
+    "page": "https://commons.wikimedia.org/wiki/File:Ha_Long_Bay_-_Halong1419.jpg"
+   },
+   {
+    "title": "File:Ha Long Bay - Halong1431.jpg",
+    "w": 3888,
+    "h": 5184,
+    "lic": "CC0",
+    "artist": "lumoplank",
+    "page": "https://commons.wikimedia.org/wiki/File:Ha_Long_Bay_-_Halong1431.jpg"
+   },
+   {
+    "title": "File:Halong Bay - Flickr - tuanleanh5561.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "Public domain",
+    "artist": "Le Anh Tuan",
+    "page": "https://commons.wikimedia.org/wiki/File:Halong_Bay_-_Flickr_-_tuanleanh5561.jpg"
+   },
+   {
+    "title": "File:I woke up from a short catnap to find we are moving all the time (31635873605).jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY 2.0",
+    "artist": "shankar s. from Dubai, united arab emirates",
+    "page": "https://commons.wikimedia.org/wiki/File:I_woke_up_from_a_short_catnap_to_find_we_are_moving_all_the_time_(31635873605).jpg"
+   },
+   {
+    "title": "File:Our boat was moving all this time! (31489293862).jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY 2.0",
+    "artist": "shankar s. from Dubai, united arab emirates",
+    "page": "https://commons.wikimedia.org/wiki/File:Our_boat_was_moving_all_this_time!_(31489293862).jpg"
+   }
+  ]
+ },
+ "giza": {
+  "query": "Great Pyramid of Giza Khufu",
+  "error": null,
+  "cands": [
+   {
+    "title": "File:Giza Great Pyramid of Khufu (9793885004).jpg",
+    "w": 3663,
+    "h": 2469,
+    "lic": "CC0",
+    "artist": "Gary Todd from Xinzheng, China",
+    "page": "https://commons.wikimedia.org/wiki/File:Giza_Great_Pyramid_of_Khufu_(9793885004).jpg"
+   },
+   {
+    "title": "File:Giza Great Pyramid of Khufu (9793898043).jpg",
+    "w": 3849,
+    "h": 2591,
+    "lic": "CC0",
+    "artist": "Gary Todd from Xinzheng, China",
+    "page": "https://commons.wikimedia.org/wiki/File:Giza_Great_Pyramid_of_Khufu_(9793898043).jpg"
+   },
+   {
+    "title": "File:Giza Great Pyramid of Khufu (9793952173).jpg",
+    "w": 3667,
+    "h": 2453,
+    "lic": "CC0",
+    "artist": "Gary Todd from Xinzheng, China",
+    "page": "https://commons.wikimedia.org/wiki/File:Giza_Great_Pyramid_of_Khufu_(9793952173).jpg"
+   },
+   {
+    "title": "File:Great Pyramid (Pyramid of Cheops Khufu), Giza, GG, EGY (40936203693).jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC0",
+    "artist": "Warren LeMay from Chicago, IL, United States",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_(Pyramid_of_Cheops_Khufu),_Giza,_GG,_EGY_(40936203693).jpg"
+   },
+   {
+    "title": "File:Great Pyramid (Pyramid of Cheops Khufu), Giza, GG, EGY (40936205113).jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC0",
+    "artist": "Warren LeMay from Chicago, IL, United States",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_(Pyramid_of_Cheops_Khufu),_Giza,_GG,_EGY_(40936205113).jpg"
+   },
+   {
+    "title": "File:Great Pyramid (Pyramid of Cheops Khufu), Giza, GG, EGY (40936215363).jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC0",
+    "artist": "Warren LeMay from Chicago, IL, United States",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_(Pyramid_of_Cheops_Khufu),_Giza,_GG,_EGY_(40936215363).jpg"
+   },
+   {
+    "title": "File:Great Pyramid (Pyramid of Cheops Khufu), Giza, GG, EGY (40936250113).jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC0",
+    "artist": "Warren LeMay from Chicago, IL, United States",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_(Pyramid_of_Cheops_Khufu),_Giza,_GG,_EGY_(40936250113).jpg"
+   },
+   {
+    "title": "File:Great Pyramid (Pyramid of Cheops Khufu), Giza, GG, EGY (47850661192).jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC0",
+    "artist": "Warren LeMay from Chicago, IL, United States",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_(Pyramid_of_Cheops_Khufu),_Giza,_GG,_EGY_(47850661192).jpg"
+   }
+  ]
+ },
+ "petra": {
+  "query": "Al Khazneh Petra Treasury",
+  "error": null,
+  "cands": [
+   {
+    "title": "File:Al-Khazneh (The Treasury) 2, Petra, Jordan.jpg",
+    "w": 3072,
+    "h": 2048,
+    "lic": "CC BY 4.0",
+    "artist": "Vyacheslav Argenberg",
+    "page": "https://commons.wikimedia.org/wiki/File:Al-Khazneh_(The_Treasury)_2,_Petra,_Jordan.jpg"
+   },
+   {
+    "title": "File:Al-Khazneh (Treasury) Petra.JPG",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Kfoulk",
+    "page": "https://commons.wikimedia.org/wiki/File:Al-Khazneh_(Treasury)_Petra.JPG"
+   },
+   {
+    "title": "File:Al-Khazneh 2, Petra, Jordan.jpg",
+    "w": 3072,
+    "h": 2048,
+    "lic": "CC BY 4.0",
+    "artist": "Vyacheslav Argenberg",
+    "page": "https://commons.wikimedia.org/wiki/File:Al-Khazneh_2,_Petra,_Jordan.jpg"
+   },
+   {
+    "title": "File:Al Khazneh (The Treasury) - Petra, Jordan - 14 Oct. 2009.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 2.0",
+    "artist": "David Berkowitz from New York, NY, USA",
+    "page": "https://commons.wikimedia.org/wiki/File:Al_Khazneh_(The_Treasury)_-_Petra,_Jordan_-_14_Oct._2009.jpg"
+   },
+   {
+    "title": "File:Petra , Al-Khazneh 2.jpg",
+    "w": 3494,
+    "h": 3197,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Faraheed",
+    "page": "https://commons.wikimedia.org/wiki/File:Petra_,_Al-Khazneh_2.jpg"
+   },
+   {
+    "title": "File:Petra Al Khazneh 1975.jpg",
+    "w": 4928,
+    "h": 3280,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Dosseman",
+    "page": "https://commons.wikimedia.org/wiki/File:Petra_Al_Khazneh_1975.jpg"
+   },
+   {
+    "title": "File:Petra Al Khazneh 2404.jpg",
+    "w": 4928,
+    "h": 3280,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Dosseman",
+    "page": "https://commons.wikimedia.org/wiki/File:Petra_Al_Khazneh_2404.jpg"
+   },
+   {
+    "title": "File:Petra detail of Al Khazneh (The treasury) 1781.jpg",
+    "w": 4928,
+    "h": 3280,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Dosseman",
+    "page": "https://commons.wikimedia.org/wiki/File:Petra_detail_of_Al_Khazneh_(The_treasury)_1781.jpg"
+   }
+  ]
+ },
+ "jerusalem": {
+  "query": "Dome of the Rock Jerusalem old city",
+  "error": null,
+  "cands": [
+   {
+    "title": "File:Dome of the Rock, South Facade (2008) 06.jpg",
+    "w": 3439,
+    "h": 2431,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Godot13",
+    "page": "https://commons.wikimedia.org/wiki/File:Dome_of_the_Rock,_South_Facade_(2008)_06.jpg"
+   },
+   {
+    "title": "File:Dome of the Rock - Temple Mount - Old City - Jerusalem - 01 (5684504936).jpg",
+    "w": 3456,
+    "h": 2304,
+    "lic": "CC BY-SA 2.0",
+    "artist": "Adam Jones from Kelowna, BC, Canada",
+    "page": "https://commons.wikimedia.org/wiki/File:Dome_of_the_Rock_-_Temple_Mount_-_Old_City_-_Jerusalem_-_01_(5684504936).jpg"
+   },
+   {
+    "title": "File:Dome of the Rock - Temple Mount - Old City - Jerusalem - 02 (5683939499).jpg",
+    "w": 3456,
+    "h": 2304,
+    "lic": "CC BY-SA 2.0",
+    "artist": "Adam Jones from Kelowna, BC, Canada",
+    "page": "https://commons.wikimedia.org/wiki/File:Dome_of_the_Rock_-_Temple_Mount_-_Old_City_-_Jerusalem_-_02_(5683939499).jpg"
+   },
+   {
+    "title": "File:Dome of the Rock - Temple Mount - Old City - Jerusalem - 03 (5684524776).jpg",
+    "w": 3456,
+    "h": 2304,
+    "lic": "CC BY-SA 2.0",
+    "artist": "Adam Jones from Kelowna, BC, Canada",
+    "page": "https://commons.wikimedia.org/wiki/File:Dome_of_the_Rock_-_Temple_Mount_-_Old_City_-_Jerusalem_-_03_(5684524776).jpg"
+   },
+   {
+    "title": "File:Dome of the Rock - Temple Mount - Old City - Jerusalem - Palestine - 04 (5684531932).jpg",
+    "w": 3456,
+    "h": 2304,
+    "lic": "CC BY-SA 2.0",
+    "artist": "Adam Jones from Kelowna, BC, Canada",
+    "page": "https://commons.wikimedia.org/wiki/File:Dome_of_the_Rock_-_Temple_Mount_-_Old_City_-_Jerusalem_-_Palestine_-_04_(5684531932).jpg"
+   },
+   {
+    "title": "File:Dome of the Rock and Old City of Jerusalem view from Mount of Olives.jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "Public domain",
+    "artist": "Yoav Dothan",
+    "page": "https://commons.wikimedia.org/wiki/File:Dome_of_the_Rock_and_Old_City_of_Jerusalem_view_from_Mount_of_Olives.jpg"
+   },
+   {
+    "title": "File:ISR-2013-Jerusalem-Temple Mount-Dome of the Rock-Façade 03.jpg",
+    "w": 6222,
+    "h": 3500,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Godot13",
+    "page": "https://commons.wikimedia.org/wiki/File:ISR-2013-Jerusalem-Temple_Mount-Dome_of_the_Rock-Fa%C3%A7ade_03.jpg"
+   },
+   {
+    "title": "File:ISR-2015-Jerusalem-Temple Mount-Dome of the Rock and Al-Mawazin.jpg",
+    "w": 6658,
+    "h": 5000,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Godot13",
+    "page": "https://commons.wikimedia.org/wiki/File:ISR-2015-Jerusalem-Temple_Mount-Dome_of_the_Rock_and_Al-Mawazin.jpg"
+   }
+  ]
+ },
+ "hagia": {
+  "query": "Hagia Sophia exterior Istanbul",
+  "error": null,
+  "cands": [
+   {
+    "title": "File:Exterior of Hagia Sophia (1) - Istanbul (2022).jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "artist": "ImanFakhri",
+    "page": "https://commons.wikimedia.org/wiki/File:Exterior_of_Hagia_Sophia_(1)_-_Istanbul_(2022).jpg"
+   },
+   {
+    "title": "File:Exterior of Hagia Sophia (2) - Istanbul (2022).jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "artist": "ImanFakhri",
+    "page": "https://commons.wikimedia.org/wiki/File:Exterior_of_Hagia_Sophia_(2)_-_Istanbul_(2022).jpg"
+   },
+   {
+    "title": "File:Hagia Sophia, Istanbul (52102385263).jpg",
+    "w": 4743,
+    "h": 3162,
+    "lic": "CC BY 2.0",
+    "artist": "Ninara",
+    "page": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia,_Istanbul_(52102385263).jpg"
+   },
+   {
+    "title": "File:Hagia Sophia, Istanbul (52102385408).jpg",
+    "w": 4658,
+    "h": 3219,
+    "lic": "CC BY 2.0",
+    "artist": "Ninara",
+    "page": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia,_Istanbul_(52102385408).jpg"
+   },
+   {
+    "title": "File:Hagia Sophia, Istanbul (52112275239).jpg",
+    "w": 4743,
+    "h": 3162,
+    "lic": "CC BY 2.0",
+    "artist": "Ninara",
+    "page": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia,_Istanbul_(52112275239).jpg"
+   },
+   {
+    "title": "File:Hagia Sophia - Exterior with the sultans' tombs.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Alena Belova for Exhibo",
+    "page": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_-_Exterior_with_the_sultans%27_tombs.jpg"
+   },
+   {
+    "title": "File:Hagia Sophia 22.jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC BY-SA 4.0",
+    "artist": "MilenaBal",
+    "page": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_22.jpg"
+   },
+   {
+    "title": "File:Hagia Sophia February 2013 02.jpg",
+    "w": 3461,
+    "h": 2310,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Arild Vågen",
+    "page": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_February_2013_02.jpg"
+   }
+  ]
+ },
+ "samarkand": {
+  "query": "Registan square Samarkand panorama",
+  "error": null,
+  "cands": []
+ },
+ "colosseum": {
+  "query": "Colosseum Rome exterior",
+  "error": null,
+  "cands": [
+   {
+    "title": "File:Colosseum-Rome-May-2009.jpg",
+    "w": 3264,
+    "h": 2346,
+    "lic": "CC BY 4.0",
+    "artist": "Acediscovery",
+    "page": "https://commons.wikimedia.org/wiki/File:Colosseum-Rome-May-2009.jpg"
+   },
+   {
+    "title": "File:Colosseum Rome 2023 01.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Wiki leylek",
+    "page": "https://commons.wikimedia.org/wiki/File:Colosseum_Rome_2023_01.jpg"
+   },
+   {
+    "title": "File:Colosseum Rome 2023 02.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Wiki leylek",
+    "page": "https://commons.wikimedia.org/wiki/File:Colosseum_Rome_2023_02.jpg"
+   },
+   {
+    "title": "File:Colosseum Rome 2023 03.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Wiki leylek",
+    "page": "https://commons.wikimedia.org/wiki/File:Colosseum_Rome_2023_03.jpg"
+   },
+   {
+    "title": "File:Colosseum Rome DSC06208.jpg",
+    "w": 5456,
+    "h": 3632,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Debashritaiitmandi",
+    "page": "https://commons.wikimedia.org/wiki/File:Colosseum_Rome_DSC06208.jpg"
+   },
+   {
+    "title": "File:Colosseum exterior at night, Rome, Italy (Ank Kumar) 01.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Ank Kumar",
+    "page": "https://commons.wikimedia.org/wiki/File:Colosseum_exterior_at_night,_Rome,_Italy_(Ank_Kumar)_01.jpg"
+   },
+   {
+    "title": "File:Colosseum exterior at night, Rome, Italy (Ank Kumar) 02.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Ank Kumar",
+    "page": "https://commons.wikimedia.org/wiki/File:Colosseum_exterior_at_night,_Rome,_Italy_(Ank_Kumar)_02.jpg"
+   },
+   {
+    "title": "File:Colosseum exterior at night, Rome, Italy (Ank Kumar) 03.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Ank Kumar",
+    "page": "https://commons.wikimedia.org/wiki/File:Colosseum_exterior_at_night,_Rome,_Italy_(Ank_Kumar)_03.jpg"
+   }
+  ]
+ },
+ "acropolis": {
+  "query": "Parthenon Acropolis Athens",
+  "error": null,
+  "cands": [
+   {
+    "title": "File:Acropolis Parthenon Athens Greece.jpg",
+    "w": 4397,
+    "h": 1885,
+    "lic": "CC0",
+    "artist": "Jebulon",
+    "page": "https://commons.wikimedia.org/wiki/File:Acropolis_Parthenon_Athens_Greece.jpg"
+   },
+   {
+    "title": "File:Athens Acropolis Parthenon (27827579884).jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC0",
+    "artist": "Gary Todd from Xinzheng, China",
+    "page": "https://commons.wikimedia.org/wiki/File:Athens_Acropolis_Parthenon_(27827579884).jpg"
+   },
+   {
+    "title": "File:Athens Acropolis Parthenon (27827974593).jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC0",
+    "artist": "Gary Todd from Xinzheng, China",
+    "page": "https://commons.wikimedia.org/wiki/File:Athens_Acropolis_Parthenon_(27827974593).jpg"
+   },
+   {
+    "title": "File:Athens Acropolis Parthenon (27828101733).jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC0",
+    "artist": "Gary Todd from Xinzheng, China",
+    "page": "https://commons.wikimedia.org/wiki/File:Athens_Acropolis_Parthenon_(27828101733).jpg"
+   },
+   {
+    "title": "File:Athens Acropolis Parthenon (28160704370).jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC0",
+    "artist": "Gary Todd from Xinzheng, China",
+    "page": "https://commons.wikimedia.org/wiki/File:Athens_Acropolis_Parthenon_(28160704370).jpg"
+   },
+   {
+    "title": "File:Athens Acropolis Parthenon (28160743600).jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC0",
+    "artist": "Gary Todd from Xinzheng, China",
+    "page": "https://commons.wikimedia.org/wiki/File:Athens_Acropolis_Parthenon_(28160743600).jpg"
+   },
+   {
+    "title": "File:Athens Acropolis Parthenon (28161098250).jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC0",
+    "artist": "Gary Todd from Xinzheng, China",
+    "page": "https://commons.wikimedia.org/wiki/File:Athens_Acropolis_Parthenon_(28161098250).jpg"
+   },
+   {
+    "title": "File:Athens Acropolis Parthenon (28161166840).jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC0",
+    "artist": "Gary Todd from Xinzheng, China",
+    "page": "https://commons.wikimedia.org/wiki/File:Athens_Acropolis_Parthenon_(28161166840).jpg"
+   }
+  ]
+ },
+ "sagrada": {
+  "query": "Sagrada Familia Barcelona exterior",
+  "error": null,
+  "cands": [
+   {
+    "title": "File:Barcelona - Exterior of the Apse of the Sagrada Família - Western exposure.jpg",
+    "w": 6587,
+    "h": 8607,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Didier Descouens",
+    "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Exterior_of_the_Apse_of_the_Sagrada_Fam%C3%ADlia_-_Western_exposure.jpg"
+   },
+   {
+    "title": "File:Barcelona - La Sagrada Família - View North - Passion façade.jpg",
+    "w": 6048,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Txllxt TxllxT",
+    "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_La_Sagrada_Fam%C3%ADlia_-_View_North_-_Passion_fa%C3%A7ade.jpg"
+   },
+   {
+    "title": "File:Barcelona - Plaça de la Sagrada Família - View NE on La Sagrada Família.jpg",
+    "w": 6048,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Txllxt TxllxT",
+    "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Pla%C3%A7a_de_la_Sagrada_Fam%C3%ADlia_-_View_NE_on_La_Sagrada_Fam%C3%ADlia.jpg"
+   },
+   {
+    "title": "File:Barcelona Sagrada Familia, Ábside.JPG",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Jcca76",
+    "page": "https://commons.wikimedia.org/wiki/File:Barcelona_Sagrada_Familia,_%C3%81bside.JPG"
+   },
+   {
+    "title": "File:Barcelona Sagrada Familia 2019 11.jpg",
+    "w": 3888,
+    "h": 5184,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Ad Meskens\nYou are free to use this picture for any purpose as long as you credit its auth",
+    "page": "https://commons.wikimedia.org/wiki/File:Barcelona_Sagrada_Familia_2019_11.jpg"
+   },
+   {
+    "title": "File:Exterior of the Sagrada Família 42.jpg",
+    "w": 3864,
+    "h": 5152,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Nicholas Gemini",
+    "page": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Sagrada_Fam%C3%ADlia_42.jpg"
+   },
+   {
+    "title": "File:Sagrada Familia, Barcelona, España - panoramio (6).jpg",
+    "w": 3216,
+    "h": 4288,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Nelson Pérez",
+    "page": "https://commons.wikimedia.org/wiki/File:Sagrada_Familia,_Barcelona,_Espa%C3%B1a_-_panoramio_(6).jpg"
+   },
+   {
+    "title": "File:Sagrada Familia, Barcelona (1814835544).jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 2.0",
+    "artist": "Andy Mitchell from Glasgow, UK",
+    "page": "https://commons.wikimedia.org/wiki/File:Sagrada_Familia,_Barcelona_(1814835544).jpg"
+   }
+  ]
+ },
+ "alhambra": {
+  "query": "Alhambra Nasrid Palace courtyard",
+  "error": null,
+  "cands": [
+   {
+    "title": "File:Court of the Lions by night 2019.jpg",
+    "w": 5421,
+    "h": 3614,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Bjørn Christian Tørrissen",
+    "page": "https://commons.wikimedia.org/wiki/File:Court_of_the_Lions_by_night_2019.jpg"
+   },
+   {
+    "title": "File:Granada- The lion court of the Alhambra (SM stf79).png",
+    "w": 6719,
+    "h": 8949,
+    "lic": "PDM-owner",
+    "artist": "Charles Clifford",
+    "page": "https://commons.wikimedia.org/wiki/File:Granada-_The_lion_court_of_the_Alhambra_(SM_stf79).png"
+   },
+   {
+    "title": "File:Granada- View into the lion court of the Alhambra (SM stf113).png",
+    "w": 6352,
+    "h": 4464,
+    "lic": "PDM-owner",
+    "artist": "Jean Laurent",
+    "page": "https://commons.wikimedia.org/wiki/File:Granada-_View_into_the_lion_court_of_the_Alhambra_(SM_stf113).png"
+   },
+   {
+    "title": "File:Granada 2015 10 22 2204 (25415002503).jpg",
+    "w": 7022,
+    "h": 4621,
+    "lic": "CC BY-SA 2.0",
+    "artist": "Harvey Barrison from Massapequa, NY, USA",
+    "page": "https://commons.wikimedia.org/wiki/File:Granada_2015_10_22_2204_(25415002503).jpg"
+   },
+   {
+    "title": "File:Granada 2015 10 22 2205 (26017511055).jpg",
+    "w": 7360,
+    "h": 4912,
+    "lic": "CC BY-SA 2.0",
+    "artist": "Harvey Barrison from Massapequa, NY, USA",
+    "page": "https://commons.wikimedia.org/wiki/File:Granada_2015_10_22_2205_(26017511055).jpg"
+   },
+   {
+    "title": "File:Granada 2015 10 22 2206 (25951262441).jpg",
+    "w": 7360,
+    "h": 4912,
+    "lic": "CC BY-SA 2.0",
+    "artist": "Harvey Barrison from Massapequa, NY, USA",
+    "page": "https://commons.wikimedia.org/wiki/File:Granada_2015_10_22_2206_(25951262441).jpg"
+   },
+   {
+    "title": "File:Granada 2015 10 22 2209 (26017649495).jpg",
+    "w": 7442,
+    "h": 5035,
+    "lic": "CC BY-SA 2.0",
+    "artist": "Harvey Barrison from Massapequa, NY, USA",
+    "page": "https://commons.wikimedia.org/wiki/File:Granada_2015_10_22_2209_(26017649495).jpg"
+   },
+   {
+    "title": "File:Granada 2015 10 22 2210 (25415140043).jpg",
+    "w": 7360,
+    "h": 4912,
+    "lic": "CC BY-SA 2.0",
+    "artist": "Harvey Barrison from Massapequa, NY, USA",
+    "page": "https://commons.wikimedia.org/wiki/File:Granada_2015_10_22_2210_(25415140043).jpg"
+   }
+  ]
+ },
+ "louvre": {
+  "query": "Louvre pyramid Paris",
+  "error": null,
+  "cands": [
+   {
+    "title": "File:File-View of the Louvre Palace from inside of the Louvre Pyramid (006).jpg",
+    "w": 4608,
+    "h": 2592,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Fernando Losada Rodríguez",
+    "page": "https://commons.wikimedia.org/wiki/File:File-View_of_the_Louvre_Palace_from_inside_of_the_Louvre_Pyramid_(006).jpg"
+   },
+   {
+    "title": "File:Inside of the Louvre pyramid (48875938758).jpg",
+    "w": 5013,
+    "h": 2820,
+    "lic": "CC0",
+    "artist": "Ali Sabbagh",
+    "page": "https://commons.wikimedia.org/wiki/File:Inside_of_the_Louvre_pyramid_(48875938758).jpg"
+   },
+   {
+    "title": "File:Louvre, Paris - Sept 2023.jpg",
+    "w": 5995,
+    "h": 4016,
+    "lic": "CC BY-SA 2.0",
+    "artist": "Stavros Argyropoulos",
+    "page": "https://commons.wikimedia.org/wiki/File:Louvre,_Paris_-_Sept_2023.jpg"
+   },
+   {
+    "title": "File:Louvre Museum Wikimedia Commons.jpg",
+    "w": 6740,
+    "h": 2832,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Benh LIEU SONG (Flickr)",
+    "page": "https://commons.wikimedia.org/wiki/File:Louvre_Museum_Wikimedia_Commons.jpg"
+   },
+   {
+    "title": "File:Louvre Pyramid (Unsplash).jpg",
+    "w": 5329,
+    "h": 3994,
+    "lic": "CC0",
+    "artist": "Irene Ledyaeva ireneledyaeva",
+    "page": "https://commons.wikimedia.org/wiki/File:Louvre_Pyramid_(Unsplash).jpg"
+   },
+   {
+    "title": "File:Louvre Pyramid and Cour Napoléon in Paris, July 2026 03.jpg",
+    "w": 8160,
+    "h": 6120,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Dev Jadiya",
+    "page": "https://commons.wikimedia.org/wiki/File:Louvre_Pyramid_and_Cour_Napol%C3%A9on_in_Paris,_July_2026_03.jpg"
+   },
+   {
+    "title": "File:Louvre Pyramid at night from the northwest (Unsplash).jpg",
+    "w": 5601,
+    "h": 3734,
+    "lic": "CC0",
+    "artist": "Shubhagata Sengupta shxb",
+    "page": "https://commons.wikimedia.org/wiki/File:Louvre_Pyramid_at_night_from_the_northwest_(Unsplash).jpg"
+   },
+   {
+    "title": "File:Louvre and Pyramid, Paris January 2014 002.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY 2.0",
+    "artist": "Iron Pedreira Alves from Madrid, España",
+    "page": "https://commons.wikimedia.org/wiki/File:Louvre_and_Pyramid,_Paris_January_2014_002.jpg"
+   }
+  ]
+ },
+ "venice": {
+  "query": "Venice Grand Canal Rialto",
+  "error": null,
+  "cands": [
+   {
+    "title": "File:(Venice) Hotel Rialto - Riva del Ferro.jpg",
+    "w": 6490,
+    "h": 4352,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Didier Descouens",
+    "page": "https://commons.wikimedia.org/wiki/File:(Venice)_Hotel_Rialto_-_Riva_del_Ferro.jpg"
+   },
+   {
+    "title": "File:1 venice grand canal rialto bridge 2012.jpg",
+    "w": 7360,
+    "h": 4912,
+    "lic": "CC BY-SA 4.0",
+    "artist": "chensiyuan",
+    "page": "https://commons.wikimedia.org/wiki/File:1_venice_grand_canal_rialto_bridge_2012.jpg"
+   },
+   {
+    "title": "File:Ca' Rezzonico - Canal Grande da Palazzo Balbi a Rialto C.1722 - Canaletto.jpg",
+    "w": 7756,
+    "h": 5482,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Didier Descouens",
+    "page": "https://commons.wikimedia.org/wiki/File:Ca%27_Rezzonico_-_Canal_Grande_da_Palazzo_Balbi_a_Rialto_C.1722_-_Canaletto.jpg"
+   },
+   {
+    "title": "File:Canal Grande from Rialto Bridge Venice.jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY-SA 3.0",
+    "artist": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to use my photos, but please mentio",
+    "page": "https://commons.wikimedia.org/wiki/File:Canal_Grande_from_Rialto_Bridge_Venice.jpg"
+   },
+   {
+    "title": "File:Canal Grande from Rialto bridge SW.jpg",
+    "w": 7360,
+    "h": 4912,
+    "lic": "CC BY-SA 3.0",
+    "artist": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to use my photos, but please mentio",
+    "page": "https://commons.wikimedia.org/wiki/File:Canal_Grande_from_Rialto_bridge_SW.jpg"
+   },
+   {
+    "title": "File:Canaletto - The Grand Canal in Venice with the Palazzo Corner Ca'Grande - Google Art Project.jpg",
+    "w": 11455,
+    "h": 7494,
+    "lic": "Public domain",
+    "artist": "Giovanni Antonio Canal",
+    "page": "https://commons.wikimedia.org/wiki/File:Canaletto_-_The_Grand_Canal_in_Venice_with_the_Palazzo_Corner_Ca%27Grande_-_Google_Art_Project.jpg"
+   },
+   {
+    "title": "File:Fondaco dei Tedeschi Rialto Palazzo dei Camerlenghi Fabbriche Nuove a Venezia.jpg",
+    "w": 8272,
+    "h": 6200,
+    "lic": "CC BY-SA 3.0",
+    "artist": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to use my photos, but please mentio",
+    "page": "https://commons.wikimedia.org/wiki/File:Fondaco_dei_Tedeschi_Rialto_Palazzo_dei_Camerlenghi_Fabbriche_Nuove_a_Venezia.jpg"
+   },
+   {
+    "title": "File:Francesco Guardi - Grand Canal with the Rialto Bridge, Venice (c. 1780).jpg",
+    "w": 4958,
+    "h": 3635,
+    "lic": "Public domain",
+    "artist": "Francesco Guardi",
+    "page": "https://commons.wikimedia.org/wiki/File:Francesco_Guardi_-_Grand_Canal_with_the_Rialto_Bridge,_Venice_(c._1780).jpg"
+   }
+  ]
+ },
+ "lalibela": {
+  "query": "Bete Giyorgis Lalibela church",
+  "error": null,
+  "cands": [
+   {
+    "title": "File:Bete Giyorgis-Lalibela (1).jpg",
+    "w": 4320,
+    "h": 3240,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Ji-Elle",
+    "page": "https://commons.wikimedia.org/wiki/File:Bete_Giyorgis-Lalibela_(1).jpg"
+   },
+   {
+    "title": "File:Bete Giyorgis-Lalibela (2).jpg",
+    "w": 4320,
+    "h": 3240,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Ji-Elle",
+    "page": "https://commons.wikimedia.org/wiki/File:Bete_Giyorgis-Lalibela_(2).jpg"
+   },
+   {
+    "title": "File:Bete Giyorgis-Lalibela (3).jpg",
+    "w": 4320,
+    "h": 3240,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Ji-Elle",
+    "page": "https://commons.wikimedia.org/wiki/File:Bete_Giyorgis-Lalibela_(3).jpg"
+   },
+   {
+    "title": "File:Bete Giyorgis-Lalibela (4).jpg",
+    "w": 3240,
+    "h": 4320,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Ji-Elle",
+    "page": "https://commons.wikimedia.org/wiki/File:Bete_Giyorgis-Lalibela_(4).jpg"
+   },
+   {
+    "title": "File:Bete Giyorgis-Lalibela (5).jpg",
+    "w": 4320,
+    "h": 3240,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Ji-Elle",
+    "page": "https://commons.wikimedia.org/wiki/File:Bete_Giyorgis-Lalibela_(5).jpg"
+   },
+   {
+    "title": "File:Bete Giyorgis-Lalibela (6).jpg",
+    "w": 4320,
+    "h": 3240,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Ji-Elle",
+    "page": "https://commons.wikimedia.org/wiki/File:Bete_Giyorgis-Lalibela_(6).jpg"
+   },
+   {
+    "title": "File:Bete Giyorgis-Lalibela (7).jpg",
+    "w": 4320,
+    "h": 3240,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Ji-Elle",
+    "page": "https://commons.wikimedia.org/wiki/File:Bete_Giyorgis-Lalibela_(7).jpg"
+   },
+   {
+    "title": "File:Bete Giyorgis-Lalibela (8).jpg",
+    "w": 3240,
+    "h": 4320,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Ji-Elle",
+    "page": "https://commons.wikimedia.org/wiki/File:Bete_Giyorgis-Lalibela_(8).jpg"
+   }
+  ]
+ },
+ "zimbabwe": {
+  "query": "Great Zimbabwe ruins walls",
+  "error": null,
+  "cands": [
+   {
+    "title": "File:ASC Leiden - Rietveld Collection - East Africa 1975 - 05 - 033 - A wall of the ruins of Great Zimbabwe - Masvingo, Zimbabwe.jpg",
+    "w": 6550,
+    "h": 4280,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Aart Rietveld",
+    "page": "https://commons.wikimedia.org/wiki/File:ASC_Leiden_-_Rietveld_Collection_-_East_Africa_1975_-_05_-_033_-_A_wall_of_the_ruins_of_Great_Zimbabwe_-_Masvingo,_Zimbabwe.jpg"
+   },
+   {
+    "title": "File:ASC Leiden - Rietveld Collection - East Africa 1975 - 05 - 033 - A wall of the ruins of Great Zimbabwe - Masvingo, Zimbabwe.tif",
+    "w": 6550,
+    "h": 4280,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Aart Rietveld",
+    "page": "https://commons.wikimedia.org/wiki/File:ASC_Leiden_-_Rietveld_Collection_-_East_Africa_1975_-_05_-_033_-_A_wall_of_the_ruins_of_Great_Zimbabwe_-_Masvingo,_Zimbabwe.tif"
+   },
+   {
+    "title": "File:Decorative details of outer wall of Nalatele Ruins.jpg",
+    "w": 2736,
+    "h": 1824,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Robert Stewart Burrett",
+    "page": "https://commons.wikimedia.org/wiki/File:Decorative_details_of_outer_wall_of_Nalatele_Ruins.jpg"
+   },
+   {
+    "title": "File:Khami Ruins, so-called Monolith Platform.jpg",
+    "w": 2463,
+    "h": 1417,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Robert Stewart Burrett",
+    "page": "https://commons.wikimedia.org/wiki/File:Khami_Ruins,_so-called_Monolith_Platform.jpg"
+   },
+   {
+    "title": "File:Khami Main Platform.jpg",
+    "w": 2189,
+    "h": 1459,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Robert Stewart Burrett",
+    "page": "https://commons.wikimedia.org/wiki/File:Khami_Main_Platform.jpg"
+   }
+  ]
+ },
+ "kilimanjaro": {
+  "query": "Kilimanjaro from Amboseli",
+  "error": null,
+  "cands": [
+   {
+    "title": "File:2025 (challenge No. 1- old unpublished pics) - Day 172 - Mt. Kilimanjaro at sunset, Amboseli, Kenya 2015 - Flickr - ambabheg.jpg",
+    "w": 13348,
+    "h": 10011,
+    "lic": "CC BY 4.0",
+    "artist": "Forbes Johnston from Winchester, UK",
+    "page": "https://commons.wikimedia.org/wiki/File:2025_(challenge_No._1-_old_unpublished_pics)_-_Day_172_-_Mt._Kilimanjaro_at_sunset,_Amboseli,_Kenya_2015_-_Flickr_-_ambabheg.jpg"
+   },
+   {
+    "title": "File:African Sunset, Amboseli National Park (31568686487).jpg",
+    "w": 3956,
+    "h": 2773,
+    "lic": "CC BY 2.0",
+    "artist": "Ray in Manila",
+    "page": "https://commons.wikimedia.org/wiki/File:African_Sunset,_Amboseli_National_Park_(31568686487).jpg"
+   },
+   {
+    "title": "File:Amboseli National Park, Kenya (54113513312).jpg",
+    "w": 5471,
+    "h": 3533,
+    "lic": "CC BY 2.0",
+    "artist": "Nina R from Africa",
+    "page": "https://commons.wikimedia.org/wiki/File:Amboseli_National_Park,_Kenya_(54113513312).jpg"
+   },
+   {
+    "title": "File:Amboseli National Park and Mt. Kilimanjaro.jpg",
+    "w": 5860,
+    "h": 3907,
+    "lic": "CC BY 4.0",
+    "artist": "Ninaras",
+    "page": "https://commons.wikimedia.org/wiki/File:Amboseli_National_Park_and_Mt._Kilimanjaro.jpg"
+   },
+   {
+    "title": "File:Amboseli Park - Kilimanjaro Giraffe.jpg",
+    "w": 4592,
+    "h": 3056,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Lafleursauvage",
+    "page": "https://commons.wikimedia.org/wiki/File:Amboseli_Park_-_Kilimanjaro_Giraffe.jpg"
+   },
+   {
+    "title": "File:Amboseli Park - Kilimanjaro elephant.jpg",
+    "w": 4592,
+    "h": 3056,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Lafleursauvage",
+    "page": "https://commons.wikimedia.org/wiki/File:Amboseli_Park_-_Kilimanjaro_elephant.jpg"
+   },
+   {
+    "title": "File:Amboseli park- Mount Kilimanjaro.jpg",
+    "w": 4592,
+    "h": 3056,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Lafleursauvage",
+    "page": "https://commons.wikimedia.org/wiki/File:Amboseli_park-_Mount_Kilimanjaro.jpg"
+   },
+   {
+    "title": "File:Kilimanjaro! (32809449011).jpg",
+    "w": 4896,
+    "h": 3672,
+    "lic": "CC BY 2.0",
+    "artist": "Regina Hart from Industry, United States",
+    "page": "https://commons.wikimedia.org/wiki/File:Kilimanjaro!_(32809449011).jpg"
+   }
+  ]
+ },
+ "machu": {
+  "query": "Machu Picchu classic view",
+  "error": null,
+  "cands": [
+   {
+    "title": "File:Classic view. (35917732270).jpg",
+    "w": 4288,
+    "h": 3216,
+    "lic": "CC BY 2.0",
+    "artist": "young shanahan from Bogotá, Colombia",
+    "page": "https://commons.wikimedia.org/wiki/File:Classic_view._(35917732270).jpg"
+   },
+   {
+    "title": "File:Haunya Picchu (Machu Picchu) Pérou (2).jpg",
+    "w": 4320,
+    "h": 3240,
+    "lic": "CC BY-SA 4.0",
+    "artist": "PIERRE ANDRE LECLERCQ",
+    "page": "https://commons.wikimedia.org/wiki/File:Haunya_Picchu_(Machu_Picchu)_P%C3%A9rou_(2).jpg"
+   },
+   {
+    "title": "File:Machu.- Picchu Intihuatana .jpg",
+    "w": 3240,
+    "h": 3791,
+    "lic": "CC BY-SA 4.0",
+    "artist": "PIERRE ANDRE LECLERCQ",
+    "page": "https://commons.wikimedia.org/wiki/File:Machu.-_Picchu_Intihuatana_.jpg"
+   },
+   {
+    "title": "File:Machu Picchu, Overlook 1.jpg",
+    "w": 8064,
+    "h": 6048,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Steve FUNG",
+    "page": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Overlook_1.jpg"
+   },
+   {
+    "title": "File:Machu Picchu, la maison du Gardien.jpg",
+    "w": 3577,
+    "h": 2450,
+    "lic": "CC BY-SA 4.0",
+    "artist": "PIERRE ANDRE LECLERCQ",
+    "page": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_la_maison_du_Gardien.jpg"
+   },
+   {
+    "title": "File:Machu Picchu, la maison du Gardien (2).jpg",
+    "w": 4320,
+    "h": 1859,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Pierre André Leclercq",
+    "page": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_la_maison_du_Gardien_(2).jpg"
+   },
+   {
+    "title": "File:Machu Picchu with Huayna Picchu Pérou (2).jpg",
+    "w": 3240,
+    "h": 3405,
+    "lic": "CC BY-SA 4.0",
+    "artist": "PIERRE ANDRE LECLERCQ",
+    "page": "https://commons.wikimedia.org/wiki/File:Machu_Picchu_with_Huayna_Picchu_P%C3%A9rou_(2).jpg"
+   },
+   {
+    "title": "File:Machu Picchu with Huayna Picchu Pérou (3).jpg",
+    "w": 4320,
+    "h": 3240,
+    "lic": "CC BY-SA 4.0",
+    "artist": "PIERRE ANDRE LECLERCQ",
+    "page": "https://commons.wikimedia.org/wiki/File:Machu_Picchu_with_Huayna_Picchu_P%C3%A9rou_(3).jpg"
+   }
+  ]
+ },
+ "chichen": {
+  "query": "Chichen Itza El Castillo pyramid",
+  "error": null,
+  "cands": [
+   {
+    "title": "File:Chichen Itza, El Castillo (14180679857).jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY 2.0",
+    "artist": "Arian Zwegers from Brussels, Belgium",
+    "page": "https://commons.wikimedia.org/wiki/File:Chichen_Itza,_El_Castillo_(14180679857).jpg"
+   },
+   {
+    "title": "File:Chichen Itza, El Castillo (14366170794).jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY 2.0",
+    "artist": "Arian Zwegers from Brussels, Belgium",
+    "page": "https://commons.wikimedia.org/wiki/File:Chichen_Itza,_El_Castillo_(14366170794).jpg"
+   },
+   {
+    "title": "File:Chichen Itza 3.jpg",
+    "w": 9771,
+    "h": 5197,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Daniel Schwen",
+    "page": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg"
+   },
+   {
+    "title": "File:Chichen İtza piramidi 2014-06-12 22-19.jpg",
+    "w": 3338,
+    "h": 1916,
+    "lic": "CC BY 2.0",
+    "artist": "Frank Kovalchek from Anchorage, Alaska, USA",
+    "page": "https://commons.wikimedia.org/wiki/File:Chichen_%C4%B0tza_piramidi_2014-06-12_22-19.jpg"
+   },
+   {
+    "title": "File:El Castillo , den centrala pyramiden - SMVK - 0307.f.0010.tif",
+    "w": 4047,
+    "h": 2668,
+    "lic": "CC0",
+    "artist": "Sigvald Linné",
+    "page": "https://commons.wikimedia.org/wiki/File:El_Castillo_,_den_centrala_pyramiden_-_SMVK_-_0307.f.0010.tif"
+   },
+   {
+    "title": "File:El Castillo = Pyramid of Kukulkan (21791157371).jpg",
+    "w": 3143,
+    "h": 2072,
+    "lic": "CC BY-SA 2.0",
+    "artist": "Bernard DUPONT from FRANCE",
+    "page": "https://commons.wikimedia.org/wiki/File:El_Castillo_%3D_Pyramid_of_Kukulkan_(21791157371).jpg"
+   },
+   {
+    "title": "File:El Castillo Stitch 2008 Edit 2.jpg",
+    "w": 4862,
+    "h": 3011,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Fcb981",
+    "page": "https://commons.wikimedia.org/wiki/File:El_Castillo_Stitch_2008_Edit_2.jpg"
+   },
+   {
+    "title": "File:Mexico-6027 - Good-bye Chichen Itza (4654577066).jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY-SA 2.0",
+    "artist": "Dennis G. Jarvis",
+    "page": "https://commons.wikimedia.org/wiki/File:Mexico-6027_-_Good-bye_Chichen_Itza_(4654577066).jpg"
+   }
+  ]
+ },
+ "liberty": {
+  "query": "Statue of Liberty New York",
+  "error": null,
+  "cands": [
+   {
+    "title": "File:Liberty Island photo Don Ramey Logan.jpg",
+    "w": 4800,
+    "h": 3200,
+    "lic": "CC BY 4.0",
+    "artist": "Don Ramey Logan",
+    "page": "https://commons.wikimedia.org/wiki/File:Liberty_Island_photo_Don_Ramey_Logan.jpg"
+   },
+   {
+    "title": "File:New York City (New York, USA), Statue of Liberty -- 2012 -- 6660.jpg",
+    "w": 4586,
+    "h": 2794,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Dietmar Rabich",
+    "page": "https://commons.wikimedia.org/wiki/File:New_York_City_(New_York,_USA),_Statue_of_Liberty_--_2012_--_6660.jpg"
+   },
+   {
+    "title": "File:Statue of Liberty, NY.jpg",
+    "w": 3558,
+    "h": 2668,
+    "lic": "CC BY 2.0",
+    "artist": "William Warby",
+    "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty,_NY.jpg"
+   },
+   {
+    "title": "File:Statue of Liberty, New York City, 20231001 1037 0857.jpg",
+    "w": 4740,
+    "h": 3164,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Jakub Hałun",
+    "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty,_New_York_City,_20231001_1037_0857.jpg"
+   },
+   {
+    "title": "File:Statue of Liberty, New York City, 20231001 1040 0875.jpg",
+    "w": 3196,
+    "h": 4077,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Jakub Hałun",
+    "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty,_New_York_City,_20231001_1040_0875.jpg"
+   },
+   {
+    "title": "File:Statue of Liberty - 04.jpg",
+    "w": 3000,
+    "h": 2250,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Carlos Delgado",
+    "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty_-_04.jpg"
+   },
+   {
+    "title": "File:Statue of Liberty Annular Solar Eclipse (51239095574).jpg",
+    "w": 6377,
+    "h": 3810,
+    "lic": "CC BY 2.0",
+    "artist": "Anthony Quintano from Mount Laurel, United States",
+    "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty_Annular_Solar_Eclipse_(51239095574).jpg"
+   },
+   {
+    "title": "File:Statue of Liberty and Upper New York Bay from Valentino Pier 8.jpg",
+    "w": 4572,
+    "h": 2592,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Rhododendrites",
+    "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty_and_Upper_New_York_Bay_from_Valentino_Pier_8.jpg"
+   }
+  ]
+ },
+ "grand-canyon": {
+  "query": "Grand Canyon Mather Point",
+  "error": null,
+  "cands": [
+   {
+    "title": "File:0427 Grand Canyon Mather Point (5333623276).jpg",
+    "w": 3000,
+    "h": 2000,
+    "lic": "CC BY 2.0",
+    "artist": "Grand Canyon National Park",
+    "page": "https://commons.wikimedia.org/wiki/File:0427_Grand_Canyon_Mather_Point_(5333623276).jpg"
+   },
+   {
+    "title": "File:Grand Canyon Mather Point 2013.jpg",
+    "w": 4928,
+    "h": 3264,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Tuxyso",
+    "page": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_Mather_Point_2013.jpg"
+   },
+   {
+    "title": "File:Grand Canyon National Park Mather Point Pano 03 (7553734530).jpg",
+    "w": 3000,
+    "h": 2556,
+    "lic": "CC BY 2.0",
+    "artist": "Grand Canyon National Park",
+    "page": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_National_Park_Mather_Point_Pano_03_(7553734530).jpg"
+   },
+   {
+    "title": "File:Mather Point at Grand Canyon.jpg",
+    "w": 4032,
+    "h": 2867,
+    "lic": "CC BY 4.0",
+    "artist": "Bigmacthealmanac",
+    "page": "https://commons.wikimedia.org/wiki/File:Mather_Point_at_Grand_Canyon.jpg"
+   },
+   {
+    "title": "File:View from Mather Point.jpg",
+    "w": 6000,
+    "h": 2606,
+    "lic": "Public domain",
+    "artist": "Michael Quinn (National Park Service)",
+    "page": "https://commons.wikimedia.org/wiki/File:View_from_Mather_Point.jpg"
+   },
+   {
+    "title": "File:View of Grand Canyon at Mather Point.jpg",
+    "w": 3878,
+    "h": 2909,
+    "lic": "CC BY 4.0",
+    "artist": "Bigmacthealmanac",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_Grand_Canyon_at_Mather_Point.jpg"
+   },
+   {
+    "title": "File:Grand Canyon Inversion 2013 - Mather Point - Flickr - Grand Canyon NPS.jpg",
+    "w": 2590,
+    "h": 1088,
+    "lic": "Public domain",
+    "artist": "Grand Canyon National Park",
+    "page": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_Inversion_2013_-_Mather_Point_-_Flickr_-_Grand_Canyon_NPS.jpg"
+   },
+   {
+    "title": "File:Grand Canyon Inversion 2013 - Mather Point III - Flickr - Grand Canyon NPS.jpg",
+    "w": 2590,
+    "h": 1088,
+    "lic": "Public domain",
+    "artist": "Grand Canyon National Park",
+    "page": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_Inversion_2013_-_Mather_Point_III_-_Flickr_-_Grand_Canyon_NPS.jpg"
+   }
+  ]
+ },
+ "redeemer": {
+  "query": "Cristo Redentor Rio de Janeiro",
+  "error": null,
+  "cands": [
+   {
+    "title": "File:Bell 206L-4 LongRanger IV over Botafogo Bay, Rio de Janeiro.jpg",
+    "w": 5379,
+    "h": 3353,
+    "lic": "CC0",
+    "artist": "Wilfredo Rodríguez (Wilfredor)",
+    "page": "https://commons.wikimedia.org/wiki/File:Bell_206L-4_LongRanger_IV_over_Botafogo_Bay,_Rio_de_Janeiro.jpg"
+   },
+   {
+    "title": "File:Boca da Baía de Guanabara e orlas artificiais - Parque do Flamengo, Fortes Históricos de Niterói, Monumento Natural do Pão de Açúcar, orla marítima de Copacabana - Rio de Janeiro - 20240623064031.jpg",
+    "w": 4611,
+    "h": 3054,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Donatas Dabravolskas",
+    "page": "https://commons.wikimedia.org/wiki/File:Boca_da_Ba%C3%ADa_de_Guanabara_e_orlas_artificiais_-_Parque_do_Flamengo,_Fortes_Hist%C3%B3ricos_de_Niter%C3%B3i,_Monumento_Natural_do_P%C3%A3o_de_A%C3%A7%C3%BAcar,_orla_mar%C3%ADtima_de_Copacabana_-_Rio_de_Janeiro_-_20240623064031.jpg"
+   },
+   {
+    "title": "File:Corcovado sunset silhouette.jpg",
+    "w": 3080,
+    "h": 2200,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Jay.Jarosz",
+    "page": "https://commons.wikimedia.org/wiki/File:Corcovado_sunset_silhouette.jpg"
+   },
+   {
+    "title": "File:Cristo Redentor (3).JPG",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Thaismay",
+    "page": "https://commons.wikimedia.org/wiki/File:Cristo_Redentor_(3).JPG"
+   },
+   {
+    "title": "File:Cristo Redentor - Rio de Janeiro RJ.jpg",
+    "w": 4928,
+    "h": 3235,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Ribeiroju",
+    "page": "https://commons.wikimedia.org/wiki/File:Cristo_Redentor_-_Rio_de_Janeiro_RJ.jpg"
+   },
+   {
+    "title": "File:Cristo Redentor Rio de Janeiro 2016.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Carlos esteban oviedo",
+    "page": "https://commons.wikimedia.org/wiki/File:Cristo_Redentor_Rio_de_Janeiro_2016.jpg"
+   },
+   {
+    "title": "File:Cristo Redentor Rio de Janeiro Brasil - panoramio.jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Andrés Franchi Ugart…",
+    "page": "https://commons.wikimedia.org/wiki/File:Cristo_Redentor_Rio_de_Janeiro_Brasil_-_panoramio.jpg"
+   },
+   {
+    "title": "File:Cristo Redentor Rio de Janeiro Brasil - panoramio (1).jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Andrés Franchi Ugart…",
+    "page": "https://commons.wikimedia.org/wiki/File:Cristo_Redentor_Rio_de_Janeiro_Brasil_-_panoramio_(1).jpg"
+   }
+  ]
+ },
+ "opera": {
+  "query": "Sydney Opera House",
+  "error": null,
+  "cands": [
+   {
+    "title": "File:00 1375 Sydney Opera House (Australia).jpg",
+    "w": 3063,
+    "h": 2000,
+    "lic": "CC BY-SA 4.0",
+    "artist": "W. Bulach",
+    "page": "https://commons.wikimedia.org/wiki/File:00_1375_Sydney_Opera_House_(Australia).jpg"
+   },
+   {
+    "title": "File:Sydney (AU), Opera House -- 2019 -- 2130.jpg",
+    "w": 6637,
+    "h": 4425,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Dietmar Rabich",
+    "page": "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Opera_House_--_2019_--_2130.jpg"
+   },
+   {
+    "title": "File:Sydney (AU), Opera House -- 2019 -- 2152.jpg",
+    "w": 6720,
+    "h": 3780,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Dietmar Rabich",
+    "page": "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Opera_House_--_2019_--_2152.jpg"
+   },
+   {
+    "title": "File:Sydney (AU), Opera House -- 2019 -- 2280.jpg",
+    "w": 6720,
+    "h": 4480,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Dietmar Rabich",
+    "page": "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Opera_House_--_2019_--_2280.jpg"
+   },
+   {
+    "title": "File:Sydney (AU), Opera House -- 2019 -- 2980.jpg",
+    "w": 6384,
+    "h": 4256,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Dietmar Rabich",
+    "page": "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Opera_House_--_2019_--_2980.jpg"
+   },
+   {
+    "title": "File:Sydney (AU), Opera House -- 2019 -- 2983.jpg",
+    "w": 6720,
+    "h": 4480,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Dietmar Rabich",
+    "page": "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Opera_House_--_2019_--_2983.jpg"
+   },
+   {
+    "title": "File:Sydney (AU), Opera House -- 2019 -- 2983 (bw).jpg",
+    "w": 6720,
+    "h": 4480,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Dietmar Rabich",
+    "page": "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Opera_House_--_2019_--_2983_(bw).jpg"
+   },
+   {
+    "title": "File:Sydney (AU), Opera House -- 2019 -- 2994.jpg",
+    "w": 6720,
+    "h": 4480,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Dietmar Rabich",
+    "page": "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Opera_House_--_2019_--_2994.jpg"
+   }
+  ]
+ },
+ "reef": {
+  "query": "Great Barrier Reef",
+  "error": null,
+  "cands": [
+   {
+    "title": "File:Aerial View of Great Barrier Reef, Queensland (Ank Kumar) 01.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Ank Kumar",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_View_of_Great_Barrier_Reef,_Queensland_(Ank_Kumar)_01.jpg"
+   },
+   {
+    "title": "File:Aerial View of Great Barrier Reef, Queensland (Ank Kumar) 02.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Ank Kumar",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_View_of_Great_Barrier_Reef,_Queensland_(Ank_Kumar)_02.jpg"
+   },
+   {
+    "title": "File:Aerial View of Great Barrier Reef (Ank Kumar) 01.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Ank Kumar",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_View_of_Great_Barrier_Reef_(Ank_Kumar)_01.jpg"
+   },
+   {
+    "title": "File:Aerial View of Great Barrier Reef (Ank Kumar) 02.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Ank Kumar",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_View_of_Great_Barrier_Reef_(Ank_Kumar)_02.jpg"
+   },
+   {
+    "title": "File:Aerial View of Great Barrier Reef (Ank Kumar) 03.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Ank Kumar",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_View_of_Great_Barrier_Reef_(Ank_Kumar)_03.jpg"
+   },
+   {
+    "title": "File:Aerial View of Great Barrier Reef (Ank Kumar) 04.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Ank Kumar",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_View_of_Great_Barrier_Reef_(Ank_Kumar)_04.jpg"
+   },
+   {
+    "title": "File:Aerial View of Great Barrier Reef (Ank Kumar) 05.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Ank Kumar",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_View_of_Great_Barrier_Reef_(Ank_Kumar)_05.jpg"
+   },
+   {
+    "title": "File:Aerial View of Great Barrier Reef (Ank Kumar) 06.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Ank Kumar",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_View_of_Great_Barrier_Reef_(Ank_Kumar)_06.jpg"
+   }
+  ]
+ },
+ "moai": {
+  "query": "Ahu Tongariki Easter Island",
+  "error": null,
+  "cands": [
+   {
+    "title": "File:Ahu-Tongariki-and-Traveling-Moai cropped.jpg",
+    "w": 3455,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Bjørn Christian Tørrissen",
+    "page": "https://commons.wikimedia.org/wiki/File:Ahu-Tongariki-and-Traveling-Moai_cropped.jpg"
+   },
+   {
+    "title": "File:Ahu Tongariki, Rapa Nui, Easter Island.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "artist": "Yasna sunflower",
+    "page": "https://commons.wikimedia.org/wiki/File:Ahu_Tongariki,_Rapa_Nui,_Easter_Island.jpg"
+   },
+   {
+    "title": "File:Ahu Tongariki.jpg",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY-SA 3.0",
+    "artist": "Rivi",
+    "page": "https://commons.wikimedia.org/wiki/File:Ahu_Tongariki.jpg"
+   },
+   {
+    "title": "File:Ahu Tongariki - Easter Island (5956405542).jpg",
+    "w": 3888,
+    "h": 2200,
+    "lic": "CC BY 2.0",
+    "artist": "TravelingOtter",
+    "page": "https://commons.wikimedia.org/wiki/File:Ahu_Tongariki_-_Easter_Island_(5956405542).jpg"
+   },
+   {
+    "title": "File:Ahu Tongariki - Easter Island (5956405822).jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY 2.0",
+    "artist": "TravelingOtter",
+    "page": "https://commons.wikimedia.org/wiki/File:Ahu_Tongariki_-_Easter_Island_(5956405822).jpg"
+   },
+   {
+    "title": "File:Ahu Tongariki - Easter Island (5956406190).jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY 2.0",
+    "artist": "TravelingOtter",
+    "page": "https://commons.wikimedia.org/wiki/File:Ahu_Tongariki_-_Easter_Island_(5956406190).jpg"
+   },
+   {
+    "title": "File:Easter Island, Ahu Tongariki (6691055587).jpg",
+    "w": 4272,
+    "h": 2848,
+    "lic": "CC BY 2.0",
+    "artist": "Arian Zwegers",
+    "page": "https://commons.wikimedia.org/wiki/File:Easter_Island,_Ahu_Tongariki_(6691055587).jpg"
+   },
+   {
+    "title": "File:Easter Island, Ahu Tongariki (6691207937).jpg",
+    "w": 4272,
+    "h": 2848,
+    "lic": "CC BY 2.0",
+    "artist": "Arian Zwegers",
+    "page": "https://commons.wikimedia.org/wiki/File:Easter_Island,_Ahu_Tongariki_(6691207937).jpg"
+   }
+  ]
+ }
+}

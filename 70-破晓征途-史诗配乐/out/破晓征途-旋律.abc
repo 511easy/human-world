@@ -1,0 +1,71 @@
+X:1
+T:Po Xiao Zheng Tu (Breaking Dawn March)
+C:original, after the brief in 70-破晓征途-史诗配乐/README.md
+M:4/4
+L:1/8
+Q:1/4=72
+K:Dm
+% 90 bars = 300.000 s.  Bar 1-21 intro, 22-37 theme,
+% 38-42 rise, 43-63 climax, 64-75 fall, 76-90 final.
+%
+% --- harmonic outline, one chord per bar (90 bars) ---
+D8 D8 D8 D8 D8 F,8 ^A,8 C8
+D8 D8 ^A,8 A,8 D8 ^A,8 F,8 C8
+D8 ^A,8 G,8 A,8 D8 D8 D8 ^A,8
+C8 D8 F,8 G,8 A,8 D8 D8 ^A,8
+C8 D8 F,8 G,8 A,8 D8 ^A,8 C8
+D8 D8 D8 F,8 ^A,8 C8 D8 F,8
+^A,8 C8 D8 F,8 G,8 A,8 D8 F,8
+G,8 A,8 D8 F,8 ^A,8 C8 D8 D8
+D8 ^A,8 C8 D8 F,8 G,8 A,8 D8
+^A,8 G,8 A,8 D8 D8 ^A,8 C8 D8
+F,8 G,8 A,8 D8 F,8 ^A,8 C8 D8
+D8 D8
+%
+% chord per bar: Dm Dm Dm Dm Dm F Bb C Dm Dm Bb A Dm Bb F C Dm Bb Gm A D5 Dm Dm Bb C Dm F Gm A5 Dm Dm Bb C Dm F Gm A5 Dm Bb C Dm Dm Dm F Bb C Dm F Bb C Dm F Gm A Dm F Gm A Dm F Bb C Dm Dm Dm Bb C Dm F Gm A Dm Bb Gm A Dm Dm Bb C Dm F Gm A Dm F Bb C Dm Dm Dm
+%
+% --- theme, bars 22-29 (horn) ---
+% bar 22  D3 E F2 G2
+% bar 23  A4 G2 F2
+% bar 24  D3 E F2 A2
+% bar 25  G8
+% bar 26  D3 E F2 G2
+% bar 27  A2 c2 A2 G2
+% bar 28  F2 E2 D2 A,2
+% bar 29  D8
+% --- theme, bars 30-37 (violin on top) ---
+% bar 30  D3 E F2 G2
+% bar 31  A4 G2 F2
+% bar 32  D3 E F2 A2
+% bar 33  G8
+% bar 34  D3 E F2 G2
+% bar 35  A2 c2 A2 G2
+% bar 36  F2 E2 D2 A,2
+% bar 37  D8
+% --- climax, bars 43-50 (choir + brass) ---
+% bar 43  A2 c2 d2 c2
+% bar 44  A4 G2 A2
+% bar 45  c2 d2 f2 d2
+% bar 46  c8
+% bar 47  A2 c2 d2 c2
+% bar 48  A2 c2 G2 A2
+% bar 49  F2 E2 D2 A,2
+% bar 50  D8
+% --- climax, bars 51-58 ---
+% bar 51  A2 c2 d2 c2
+% bar 52  A4 G2 A2
+% bar 53  c2 d2 f2 d2
+% bar 54  c8
+% bar 55  A2 c2 d2 c2
+% bar 56  A2 c2 G2 A2
+% bar 57  F2 E2 D2 A,2
+% bar 58  D8
+% --- final, bars 76-83 (full tutti) ---
+% bar 76  D3 E F2 G2
+% bar 77  A4 G2 F2
+% bar 78  D3 E F2 A2
+% bar 79  G8
+% bar 80  D3 E F2 G2
+% bar 81  A2 c2 A2 G2
+% bar 82  F2 E2 D2 A,2
+% bar 83  D8

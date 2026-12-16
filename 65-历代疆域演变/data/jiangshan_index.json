@@ -1,0 +1,1606 @@
+{
+  "name": "jiangshan-map GeoJSON export",
+  "license": "GPL-3.0 · jiangshan-map (Chronicles of the Realm). Historical borders are schematic approximations, not survey-grade boundaries.",
+  "crs": "EPSG:4326 (lon, lat), RFC 7946 winding",
+  "years": "Integer years; negative = BCE. There is no year 0 (-1 is 1 BCE, 1 is 1 CE).",
+  "coverage": "-403 to 1948; later years and modern provinces are not exported",
+  "prefecture_layer": "not exported (CHGIS terms); rerun with --with-prefectures for local academic use",
+  "layers": {
+    "corridors": "corridors.geojson",
+    "settlements": "settlements.geojson",
+    "milestones": "milestones.geojson",
+    "neighbors": "neighbors.geojson",
+    "rivers": "modern/rivers.geojson",
+    "lakes": "modern/lakes.geojson",
+    "hydro_labels": "modern/hydro_labels.geojson"
+  },
+  "dynasties": [
+    {
+      "key": "zhanguo",
+      "title": "战国",
+      "title_en": "Warring States",
+      "from": -403,
+      "to": -222,
+      "tint": "#7c5338",
+      "phases": [
+        {
+          "snapshot": "s_zhanguo_a",
+          "from": -403,
+          "to": -376,
+          "file": "snapshots/s_zhanguo_a.geojson",
+          "overview": "前 403 — 前 376 · 三家分晋、田氏代齐与魏霸中原：七雄并立，郑、宋、巴、蜀、越、中山尚存"
+        },
+        {
+          "snapshot": "s_zhanguo_a1",
+          "from": -375,
+          "to": -331,
+          "file": "snapshots/s_zhanguo_a1.geojson",
+          "overview": "前 375 — 前 331 · 韩灭郑迁都新郑、商鞅变法与桂陵马陵之战：宋、巴、蜀、越、中山尚存"
+        },
+        {
+          "snapshot": "s_zhanguo_a2",
+          "from": -330,
+          "to": -317,
+          "file": "snapshots/s_zhanguo_a2.geojson",
+          "overview": "前 330 — 前 317 · 雕阴之战秦尽取河西、继纳上郡与五国相王：宋、巴、蜀、越、中山、义渠尚存"
+        },
+        {
+          "snapshot": "s_zhanguo_b0",
+          "from": -316,
+          "to": -307,
+          "file": "snapshots/s_zhanguo_b0.geojson",
+          "overview": "前 316 — 前 307 · 秦司马错灭巴蜀、丹阳之战取汉中：宋、越、中山、义渠尚存"
+        },
+        {
+          "snapshot": "s_zhanguo_b1",
+          "from": -306,
+          "to": -301,
+          "file": "snapshots/s_zhanguo_b1.geojson",
+          "overview": "前 306 — 前 301 · 楚怀王灭越尽取旧吴之地：宋、中山、义渠尚存，燕尚未东辟辽东"
+        },
+        {
+          "snapshot": "s_zhanguo_b",
+          "from": -300,
+          "to": -297,
+          "file": "snapshots/s_zhanguo_b.geojson",
+          "overview": "前 300 — 前 297 · 燕将秦开辟燕北五郡、赵武灵王辟云中：劲宋尚存"
+        },
+        {
+          "snapshot": "s_zhanguo_b2",
+          "from": -296,
+          "to": -279,
+          "file": "snapshots/s_zhanguo_b2.geojson",
+          "overview": "前 296 — 前 279 · 赵灭中山、齐湣王灭宋与五国伐齐：齐楚魏三分宋地，乐毅破齐"
+        },
+        {
+          "snapshot": "s_zhanguo_c",
+          "from": -278,
+          "to": -250,
+          "file": "snapshots/s_zhanguo_c.geojson",
+          "overview": "前 278 — 前 250 · 白起拔郢、秦灭义渠与长平之战：秦取南郡上党北地，鲁周尚存"
+        },
+        {
+          "snapshot": "s_zhanguo_c2",
+          "from": -249,
+          "to": -248,
+          "file": "snapshots/s_zhanguo_c2.geojson",
+          "overview": "前 249 — 前 248 · 楚考烈王灭鲁与秦灭两周：鲁国并入楚境，秦置三川郡"
+        },
+        {
+          "snapshot": "s_zhanguo_c3",
+          "from": -247,
+          "to": -243,
+          "file": "snapshots/s_zhanguo_c3.geojson",
+          "overview": "前 247 — 前 243 · 蒙骜攻赵取晋阳：秦置太原郡，赵失发祥旧地"
+        },
+        {
+          "snapshot": "s_zhanguo_d",
+          "from": -242,
+          "to": -231,
+          "file": "snapshots/s_zhanguo_d.geojson",
+          "overview": "前 242 — 前 231 · 秦置东郡与秦王政亲政：秦地东接齐境，腰斩六国合纵"
+        },
+        {
+          "snapshot": "s_zhanguo_e1",
+          "from": -230,
+          "to": -229,
+          "file": "snapshots/s_zhanguo_e1.geojson",
+          "overview": "前 230 — 前 229 · 秦王扫六合之首灭韩国：内史腾俘韩王安，置颍川郡"
+        },
+        {
+          "snapshot": "s_zhanguo_e2",
+          "from": -228,
+          "to": -227,
+          "file": "snapshots/s_zhanguo_e2.geojson",
+          "overview": "前 228 — 前 227 · 秦王扫六合之攻克邯郸灭赵：王翦破赵俘赵王迁，公子嘉北奔代郡"
+        },
+        {
+          "snapshot": "s_zhanguo_e3",
+          "from": -226,
+          "to": -226,
+          "file": "snapshots/s_zhanguo_e3.geojson",
+          "overview": "前 226 · 秦王扫六合之易水破燕：荆轲刺秦后王翦攻拔燕都蓟城，燕王喜东退辽东"
+        },
+        {
+          "snapshot": "s_zhanguo_e4",
+          "from": -225,
+          "to": -224,
+          "file": "snapshots/s_zhanguo_e4.geojson",
+          "overview": "前 225 — 前 224 · 秦王扫六合之水灌大梁灭魏：王贲引河沟灌城，魏王假出降，三晋尽入秦"
+        },
+        {
+          "snapshot": "s_zhanguo_e5",
+          "from": -223,
+          "to": -223,
+          "file": "snapshots/s_zhanguo_e5.geojson",
+          "overview": "前 223 · 秦王扫六合之王翦六十万灭楚：破寿春俘楚王负刍，楚亡，燕代齐尚存"
+        },
+        {
+          "snapshot": "s_zhanguo_e6",
+          "from": -222,
+          "to": -222,
+          "file": "snapshots/s_zhanguo_e6.geojson",
+          "overview": "前 222 · 秦王扫六合之王贲灭燕与代：平辽东、灭代郡、定江南，六国唯余齐国孤悬东海"
+        }
+      ]
+    },
+    {
+      "key": "qin",
+      "title": "秦",
+      "title_en": "Qin",
+      "from": -221,
+      "to": -203,
+      "tint": "#5a554f",
+      "phases": [
+        {
+          "snapshot": "s_qin_a",
+          "from": -221,
+          "to": -216,
+          "file": "snapshots/s_qin_a.geojson"
+        },
+        {
+          "snapshot": "s_qin_b",
+          "from": -215,
+          "to": -215,
+          "file": "snapshots/s_qin_b.geojson"
+        },
+        {
+          "snapshot": "s_qin",
+          "from": -214,
+          "to": -210,
+          "file": "snapshots/s_qin.geojson"
+        },
+        {
+          "snapshot": "s_qin_c",
+          "from": -209,
+          "to": -208,
+          "file": "snapshots/s_qin_c.geojson"
+        },
+        {
+          "snapshot": "s_qin_d",
+          "from": -207,
+          "to": -207,
+          "file": "snapshots/s_qin_d.geojson"
+        },
+        {
+          "snapshot": "s_qin_chuhan",
+          "from": -206,
+          "to": -203,
+          "file": "snapshots/s_qin_chuhan.geojson"
+        }
+      ]
+    },
+    {
+      "key": "xihan",
+      "title": "西汉",
+      "title_en": "Western Han",
+      "from": -202,
+      "to": 24,
+      "tint": "#b5452f",
+      "phases": [
+        {
+          "snapshot": "s_xihan_a",
+          "from": -202,
+          "to": -175,
+          "file": "snapshots/s_xihan_a.geojson"
+        },
+        {
+          "snapshot": "s_xihan_a2",
+          "from": -174,
+          "to": -128,
+          "file": "snapshots/s_xihan_a2.geojson"
+        },
+        {
+          "snapshot": "s_xihan_b1",
+          "from": -127,
+          "to": -122,
+          "file": "snapshots/s_xihan_b1.geojson"
+        },
+        {
+          "snapshot": "s_xihan_b2",
+          "from": -121,
+          "to": -112,
+          "file": "snapshots/s_xihan_b2.geojson"
+        },
+        {
+          "snapshot": "s_xihan_b3a",
+          "from": -111,
+          "to": -111,
+          "file": "snapshots/s_xihan_b3a.geojson"
+        },
+        {
+          "snapshot": "s_xihan_b3b",
+          "from": -110,
+          "to": -110,
+          "file": "snapshots/s_xihan_b3b.geojson"
+        },
+        {
+          "snapshot": "s_xihan_b3",
+          "from": -109,
+          "to": -109,
+          "file": "snapshots/s_xihan_b3.geojson"
+        },
+        {
+          "snapshot": "s_xihan_b",
+          "from": -108,
+          "to": -61,
+          "file": "snapshots/s_xihan_b.geojson"
+        },
+        {
+          "snapshot": "s_xihan_c",
+          "from": -60,
+          "to": 7,
+          "file": "snapshots/s_xihan_c.geojson"
+        },
+        {
+          "snapshot": "s_xihan_d",
+          "from": 8,
+          "to": 17,
+          "file": "snapshots/s_xihan_d.geojson"
+        },
+        {
+          "snapshot": "s_xihan_d2",
+          "from": 18,
+          "to": 22,
+          "file": "snapshots/s_xihan_d2.geojson"
+        },
+        {
+          "snapshot": "s_xihan_e",
+          "from": 23,
+          "to": 24,
+          "file": "snapshots/s_xihan_e.geojson"
+        }
+      ]
+    },
+    {
+      "key": "donghan",
+      "title": "东汉",
+      "title_en": "Eastern Han",
+      "from": 25,
+      "to": 219,
+      "tint": "#a4432c",
+      "phases": [
+        {
+          "snapshot": "s_donghan_a0",
+          "from": 25,
+          "to": 26,
+          "file": "snapshots/s_donghan_a0.geojson"
+        },
+        {
+          "snapshot": "s_donghan_a",
+          "from": 27,
+          "to": 35,
+          "file": "snapshots/s_donghan_a.geojson"
+        },
+        {
+          "snapshot": "s_donghan_b0",
+          "from": 36,
+          "to": 42,
+          "file": "snapshots/s_donghan_b0.geojson"
+        },
+        {
+          "snapshot": "s_donghan_b",
+          "from": 43,
+          "to": 47,
+          "file": "snapshots/s_donghan_b.geojson"
+        },
+        {
+          "snapshot": "s_donghan_b2",
+          "from": 48,
+          "to": 72,
+          "file": "snapshots/s_donghan_b2.geojson"
+        },
+        {
+          "snapshot": "s_donghan_c",
+          "from": 73,
+          "to": 90,
+          "file": "snapshots/s_donghan_c.geojson"
+        },
+        {
+          "snapshot": "s_donghan",
+          "from": 91,
+          "to": 106,
+          "file": "snapshots/s_donghan.geojson"
+        },
+        {
+          "snapshot": "s_donghan_107",
+          "from": 107,
+          "to": 122,
+          "file": "snapshots/s_donghan_107.geojson"
+        },
+        {
+          "snapshot": "s_donghan_123",
+          "from": 123,
+          "to": 188,
+          "file": "snapshots/s_donghan_123.geojson"
+        },
+        {
+          "snapshot": "s_donghan_d1",
+          "from": 189,
+          "to": 195,
+          "file": "snapshots/s_donghan_d1.geojson"
+        },
+        {
+          "snapshot": "s_donghan_d2",
+          "from": 196,
+          "to": 197,
+          "file": "snapshots/s_donghan_d2.geojson"
+        },
+        {
+          "snapshot": "s_donghan_198",
+          "from": 198,
+          "to": 199,
+          "file": "snapshots/s_donghan_198.geojson"
+        },
+        {
+          "snapshot": "s_donghan_d",
+          "from": 200,
+          "to": 207,
+          "file": "snapshots/s_donghan_d.geojson"
+        },
+        {
+          "snapshot": "s_donghan_e0",
+          "from": 208,
+          "to": 210,
+          "file": "snapshots/s_donghan_e0.geojson"
+        },
+        {
+          "snapshot": "s_donghan_e1",
+          "from": 211,
+          "to": 213,
+          "file": "snapshots/s_donghan_e1.geojson"
+        },
+        {
+          "snapshot": "s_donghan_e",
+          "from": 214,
+          "to": 214,
+          "file": "snapshots/s_donghan_e.geojson"
+        },
+        {
+          "snapshot": "s_donghan_e2",
+          "from": 215,
+          "to": 218,
+          "file": "snapshots/s_donghan_e2.geojson"
+        },
+        {
+          "snapshot": "s_donghan_f",
+          "from": 219,
+          "to": 219,
+          "file": "snapshots/s_donghan_f.geojson"
+        }
+      ]
+    },
+    {
+      "key": "sanguo",
+      "title": "三国",
+      "title_en": "Three Kingdoms",
+      "from": 220,
+      "to": 279,
+      "tint": "#4a6fa5",
+      "phases": [
+        {
+          "snapshot": "s_sanguo_220",
+          "from": 220,
+          "to": 220,
+          "file": "snapshots/s_sanguo_220.geojson"
+        },
+        {
+          "snapshot": "s_sanguo_221",
+          "from": 221,
+          "to": 228,
+          "file": "snapshots/s_sanguo_221.geojson"
+        },
+        {
+          "snapshot": "s_sanguo_a",
+          "from": 229,
+          "to": 237,
+          "file": "snapshots/s_sanguo_a.geojson"
+        },
+        {
+          "snapshot": "s_sanguo",
+          "from": 238,
+          "to": 262,
+          "file": "snapshots/s_sanguo.geojson"
+        },
+        {
+          "snapshot": "s_sanguo_b",
+          "from": 263,
+          "to": 264,
+          "file": "snapshots/s_sanguo_b.geojson"
+        },
+        {
+          "snapshot": "s_sanguo_c",
+          "from": 265,
+          "to": 279,
+          "file": "snapshots/s_sanguo_c.geojson"
+        }
+      ]
+    },
+    {
+      "key": "xijin",
+      "title": "西晋",
+      "title_en": "Western Jin",
+      "from": 280,
+      "to": 316,
+      "tint": "#a0683f",
+      "phases": [
+        {
+          "snapshot": "s_xijin_a",
+          "from": 280,
+          "to": 303,
+          "file": "snapshots/s_xijin_a.geojson"
+        },
+        {
+          "snapshot": "s_xijin",
+          "from": 304,
+          "to": 305,
+          "file": "snapshots/s_xijin.geojson"
+        },
+        {
+          "snapshot": "s_xijin_a2",
+          "from": 306,
+          "to": 310,
+          "file": "snapshots/s_xijin_a2.geojson"
+        },
+        {
+          "snapshot": "s_xijin_b",
+          "from": 311,
+          "to": 316,
+          "file": "snapshots/s_xijin_b.geojson"
+        }
+      ]
+    },
+    {
+      "key": "dongjin",
+      "title": "东晋十六国",
+      "title_en": "Eastern Jin & Sixteen Kingdoms",
+      "from": 317,
+      "to": 419,
+      "tint": "#4f8a78",
+      "phases": [
+        {
+          "snapshot": "s_dongjin_317",
+          "from": 317,
+          "to": 318,
+          "file": "snapshots/s_dongjin_317.geojson"
+        },
+        {
+          "snapshot": "s_dongjin_a0",
+          "from": 319,
+          "to": 326,
+          "file": "snapshots/s_dongjin_a0.geojson"
+        },
+        {
+          "snapshot": "s_dongjin_327",
+          "from": 327,
+          "to": 328,
+          "file": "snapshots/s_dongjin_327.geojson"
+        },
+        {
+          "snapshot": "s_dongjin_a",
+          "from": 329,
+          "to": 346,
+          "file": "snapshots/s_dongjin_a.geojson"
+        },
+        {
+          "snapshot": "s_dongjin_a2",
+          "from": 347,
+          "to": 349,
+          "file": "snapshots/s_dongjin_a2.geojson"
+        },
+        {
+          "snapshot": "s_dongjin_350",
+          "from": 350,
+          "to": 350,
+          "file": "snapshots/s_dongjin_350.geojson"
+        },
+        {
+          "snapshot": "s_dongjin_351",
+          "from": 351,
+          "to": 351,
+          "file": "snapshots/s_dongjin_351.geojson"
+        },
+        {
+          "snapshot": "s_dongjin_b",
+          "from": 352,
+          "to": 369,
+          "file": "snapshots/s_dongjin_b.geojson"
+        },
+        {
+          "snapshot": "s_dongjin_b2",
+          "from": 370,
+          "to": 372,
+          "file": "snapshots/s_dongjin_b2.geojson"
+        },
+        {
+          "snapshot": "s_dongjin_373",
+          "from": 373,
+          "to": 375,
+          "file": "snapshots/s_dongjin_373.geojson"
+        },
+        {
+          "snapshot": "s_dongjin_c",
+          "from": 376,
+          "to": 383,
+          "file": "snapshots/s_dongjin_c.geojson"
+        },
+        {
+          "snapshot": "s_dongjin_384",
+          "from": 384,
+          "to": 384,
+          "file": "snapshots/s_dongjin_384.geojson"
+        },
+        {
+          "snapshot": "s_dongjin_385",
+          "from": 385,
+          "to": 385,
+          "file": "snapshots/s_dongjin_385.geojson"
+        },
+        {
+          "snapshot": "s_dongjin_d0",
+          "from": 386,
+          "to": 393,
+          "file": "snapshots/s_dongjin_d0.geojson"
+        },
+        {
+          "snapshot": "s_dongjin_394",
+          "from": 394,
+          "to": 396,
+          "file": "snapshots/s_dongjin_394.geojson"
+        },
+        {
+          "snapshot": "s_dongjin_397",
+          "from": 397,
+          "to": 397,
+          "file": "snapshots/s_dongjin_397.geojson"
+        },
+        {
+          "snapshot": "s_dongjin_d1",
+          "from": 398,
+          "to": 398,
+          "file": "snapshots/s_dongjin_d1.geojson"
+        },
+        {
+          "snapshot": "s_dongjin_399",
+          "from": 399,
+          "to": 403,
+          "file": "snapshots/s_dongjin_399.geojson"
+        },
+        {
+          "snapshot": "s_dongjin_404",
+          "from": 404,
+          "to": 406,
+          "file": "snapshots/s_dongjin_404.geojson"
+        },
+        {
+          "snapshot": "s_dongjin_d",
+          "from": 407,
+          "to": 409,
+          "file": "snapshots/s_dongjin_d.geojson"
+        },
+        {
+          "snapshot": "s_dongjin_410",
+          "from": 410,
+          "to": 412,
+          "file": "snapshots/s_dongjin_410.geojson"
+        },
+        {
+          "snapshot": "s_dongjin_e",
+          "from": 413,
+          "to": 416,
+          "file": "snapshots/s_dongjin_e.geojson"
+        },
+        {
+          "snapshot": "s_dongjin_f",
+          "from": 417,
+          "to": 419,
+          "file": "snapshots/s_dongjin_f.geojson"
+        }
+      ]
+    },
+    {
+      "key": "nanbei",
+      "title": "南北朝",
+      "title_en": "Northern & Southern Dynasties",
+      "from": 420,
+      "to": 580,
+      "tint": "#6b5b95",
+      "phases": [
+        {
+          "snapshot": "s_nanbei_0",
+          "from": 420,
+          "to": 426,
+          "file": "snapshots/s_nanbei_0.geojson"
+        },
+        {
+          "snapshot": "s_nanbei_427",
+          "from": 427,
+          "to": 430,
+          "file": "snapshots/s_nanbei_427.geojson"
+        },
+        {
+          "snapshot": "s_nanbei_0b",
+          "from": 431,
+          "to": 435,
+          "file": "snapshots/s_nanbei_0b.geojson"
+        },
+        {
+          "snapshot": "s_nanbei_0c",
+          "from": 436,
+          "to": 438,
+          "file": "snapshots/s_nanbei_0c.geojson"
+        },
+        {
+          "snapshot": "s_nanbei_a",
+          "from": 439,
+          "to": 468,
+          "file": "snapshots/s_nanbei_a.geojson"
+        },
+        {
+          "snapshot": "s_nanbei_a2",
+          "from": 469,
+          "to": 478,
+          "file": "snapshots/s_nanbei_a2.geojson"
+        },
+        {
+          "snapshot": "s_nanbei_b",
+          "from": 479,
+          "to": 501,
+          "file": "snapshots/s_nanbei_b.geojson"
+        },
+        {
+          "snapshot": "s_nanbei_c",
+          "from": 502,
+          "to": 533,
+          "file": "snapshots/s_nanbei_c.geojson"
+        },
+        {
+          "snapshot": "s_nanbei_d",
+          "from": 534,
+          "to": 549,
+          "file": "snapshots/s_nanbei_d.geojson"
+        },
+        {
+          "snapshot": "s_nanbei_d1",
+          "from": 550,
+          "to": 552,
+          "file": "snapshots/s_nanbei_d1.geojson"
+        },
+        {
+          "snapshot": "s_nanbei_d2",
+          "from": 553,
+          "to": 553,
+          "file": "snapshots/s_nanbei_d2.geojson"
+        },
+        {
+          "snapshot": "s_nanbei_d3",
+          "from": 554,
+          "to": 556,
+          "file": "snapshots/s_nanbei_d3.geojson"
+        },
+        {
+          "snapshot": "s_nanbei_e",
+          "from": 557,
+          "to": 572,
+          "file": "snapshots/s_nanbei_e.geojson"
+        },
+        {
+          "snapshot": "s_nanbei_e2",
+          "from": 573,
+          "to": 576,
+          "file": "snapshots/s_nanbei_e2.geojson"
+        },
+        {
+          "snapshot": "s_nanbei_f",
+          "from": 577,
+          "to": 580,
+          "file": "snapshots/s_nanbei_f.geojson"
+        }
+      ]
+    },
+    {
+      "key": "sui",
+      "title": "隋",
+      "title_en": "Sui",
+      "from": 581,
+      "to": 617,
+      "tint": "#8a6d3b",
+      "phases": [
+        {
+          "snapshot": "s_sui_a",
+          "from": 581,
+          "to": 586,
+          "file": "snapshots/s_sui_a.geojson"
+        },
+        {
+          "snapshot": "s_sui_a2",
+          "from": 587,
+          "to": 588,
+          "file": "snapshots/s_sui_a2.geojson"
+        },
+        {
+          "snapshot": "s_sui",
+          "from": 589,
+          "to": 608,
+          "file": "snapshots/s_sui.geojson"
+        },
+        {
+          "snapshot": "s_sui_c",
+          "from": 609,
+          "to": 616,
+          "file": "snapshots/s_sui_c.geojson"
+        },
+        {
+          "snapshot": "s_sui_d",
+          "from": 617,
+          "to": 617,
+          "file": "snapshots/s_sui_d.geojson"
+        }
+      ]
+    },
+    {
+      "key": "tang",
+      "title": "唐",
+      "title_en": "Tang",
+      "from": 618,
+      "to": 906,
+      "tint": "#c6952b",
+      "phases": [
+        {
+          "snapshot": "s_tang_0",
+          "from": 618,
+          "to": 620,
+          "file": "snapshots/s_tang_0.geojson"
+        },
+        {
+          "snapshot": "s_tang_0b",
+          "from": 621,
+          "to": 623,
+          "file": "snapshots/s_tang_0b.geojson"
+        },
+        {
+          "snapshot": "s_tang_a0",
+          "from": 624,
+          "to": 629,
+          "file": "snapshots/s_tang_a0.geojson"
+        },
+        {
+          "snapshot": "s_tang_a1",
+          "from": 630,
+          "to": 634,
+          "file": "snapshots/s_tang_a1.geojson"
+        },
+        {
+          "snapshot": "s_tang_a1b",
+          "from": 635,
+          "to": 639,
+          "file": "snapshots/s_tang_a1b.geojson"
+        },
+        {
+          "snapshot": "s_tang_a2",
+          "from": 640,
+          "to": 647,
+          "file": "snapshots/s_tang_a2.geojson"
+        },
+        {
+          "snapshot": "s_tang_a2b",
+          "from": 648,
+          "to": 656,
+          "file": "snapshots/s_tang_a2b.geojson"
+        },
+        {
+          "snapshot": "s_tang_a3",
+          "from": 657,
+          "to": 662,
+          "file": "snapshots/s_tang_a3.geojson"
+        },
+        {
+          "snapshot": "s_tang_a3b",
+          "from": 663,
+          "to": 667,
+          "file": "snapshots/s_tang_a3b.geojson"
+        },
+        {
+          "snapshot": "s_tang_a4",
+          "from": 668,
+          "to": 669,
+          "file": "snapshots/s_tang_a4.geojson"
+        },
+        {
+          "snapshot": "s_tang_a4b",
+          "from": 670,
+          "to": 675,
+          "file": "snapshots/s_tang_a4b.geojson"
+        },
+        {
+          "snapshot": "s_tang_a6",
+          "from": 676,
+          "to": 678,
+          "file": "snapshots/s_tang_a6.geojson"
+        },
+        {
+          "snapshot": "s_tang_a",
+          "from": 679,
+          "to": 685,
+          "file": "snapshots/s_tang_a.geojson"
+        },
+        {
+          "snapshot": "s_tang_a7",
+          "from": 686,
+          "to": 689,
+          "file": "snapshots/s_tang_a7.geojson"
+        },
+        {
+          "snapshot": "s_tang_wz0",
+          "from": 690,
+          "to": 691,
+          "file": "snapshots/s_tang_wz0.geojson"
+        },
+        {
+          "snapshot": "s_tang_wz1",
+          "from": 692,
+          "to": 697,
+          "file": "snapshots/s_tang_wz1.geojson"
+        },
+        {
+          "snapshot": "s_tang_wz1b",
+          "from": 698,
+          "to": 701,
+          "file": "snapshots/s_tang_wz1b.geojson"
+        },
+        {
+          "snapshot": "s_tang_wz2",
+          "from": 702,
+          "to": 704,
+          "file": "snapshots/s_tang_wz2.geojson"
+        },
+        {
+          "snapshot": "s_tang_a5z",
+          "from": 705,
+          "to": 712,
+          "file": "snapshots/s_tang_a5z.geojson"
+        },
+        {
+          "snapshot": "s_tang_a5y",
+          "from": 713,
+          "to": 725,
+          "file": "snapshots/s_tang_a5y.geojson"
+        },
+        {
+          "snapshot": "s_tang_726",
+          "from": 726,
+          "to": 737,
+          "file": "snapshots/s_tang_726.geojson"
+        },
+        {
+          "snapshot": "s_tang_a5",
+          "from": 738,
+          "to": 754,
+          "file": "snapshots/s_tang_a5.geojson"
+        },
+        {
+          "snapshot": "s_tang_b0a",
+          "from": 755,
+          "to": 756,
+          "file": "snapshots/s_tang_b0a.geojson"
+        },
+        {
+          "snapshot": "s_tang_b0b",
+          "from": 757,
+          "to": 762,
+          "file": "snapshots/s_tang_b0b.geojson"
+        },
+        {
+          "snapshot": "s_tang_b0",
+          "from": 763,
+          "to": 763,
+          "file": "snapshots/s_tang_b0.geojson"
+        },
+        {
+          "snapshot": "s_tang_b1",
+          "from": 764,
+          "to": 789,
+          "file": "snapshots/s_tang_b1.geojson"
+        },
+        {
+          "snapshot": "s_tang_b",
+          "from": 790,
+          "to": 839,
+          "file": "snapshots/s_tang_b.geojson"
+        },
+        {
+          "snapshot": "s_tang_840",
+          "from": 840,
+          "to": 847,
+          "file": "snapshots/s_tang_840.geojson"
+        },
+        {
+          "snapshot": "s_tang_c",
+          "from": 848,
+          "to": 880,
+          "file": "snapshots/s_tang_c.geojson"
+        },
+        {
+          "snapshot": "s_tang_d1",
+          "from": 881,
+          "to": 884,
+          "file": "snapshots/s_tang_d1.geojson"
+        },
+        {
+          "snapshot": "s_tang_d2",
+          "from": 885,
+          "to": 906,
+          "file": "snapshots/s_tang_d2.geojson"
+        }
+      ]
+    },
+    {
+      "key": "wudai",
+      "title": "五代十国",
+      "title_en": "Five Dynasties & Ten Kingdoms",
+      "from": 907,
+      "to": 959,
+      "tint": "#a8763a",
+      "phases": [
+        {
+          "snapshot": "s_wudai_a",
+          "from": 907,
+          "to": 922,
+          "file": "snapshots/s_wudai_a.geojson"
+        },
+        {
+          "snapshot": "s_wudai_b1",
+          "from": 923,
+          "to": 924,
+          "file": "snapshots/s_wudai_b1.geojson"
+        },
+        {
+          "snapshot": "s_wudai_b",
+          "from": 925,
+          "to": 933,
+          "file": "snapshots/s_wudai_b.geojson"
+        },
+        {
+          "snapshot": "s_wudai_b2",
+          "from": 934,
+          "to": 935,
+          "file": "snapshots/s_wudai_b2.geojson"
+        },
+        {
+          "snapshot": "s_wudai_c0",
+          "from": 936,
+          "to": 936,
+          "file": "snapshots/s_wudai_c0.geojson"
+        },
+        {
+          "snapshot": "s_wudai_c",
+          "from": 937,
+          "to": 944,
+          "file": "snapshots/s_wudai_c.geojson"
+        },
+        {
+          "snapshot": "s_wudai_c2",
+          "from": 945,
+          "to": 946,
+          "file": "snapshots/s_wudai_c2.geojson"
+        },
+        {
+          "snapshot": "s_wudai_d",
+          "from": 947,
+          "to": 950,
+          "file": "snapshots/s_wudai_d.geojson"
+        },
+        {
+          "snapshot": "s_wudai_e",
+          "from": 951,
+          "to": 954,
+          "file": "snapshots/s_wudai_e.geojson"
+        },
+        {
+          "snapshot": "s_wudai_955",
+          "from": 955,
+          "to": 957,
+          "file": "snapshots/s_wudai_955.geojson"
+        },
+        {
+          "snapshot": "s_wudai_e1",
+          "from": 958,
+          "to": 958,
+          "file": "snapshots/s_wudai_e1.geojson"
+        },
+        {
+          "snapshot": "s_wudai_e2",
+          "from": 959,
+          "to": 959,
+          "file": "snapshots/s_wudai_e2.geojson"
+        }
+      ]
+    },
+    {
+      "key": "beisong",
+      "title": "北宋",
+      "title_en": "Northern Song",
+      "from": 960,
+      "to": 1126,
+      "tint": "#5f8a4e",
+      "phases": [
+        {
+          "snapshot": "s_beisong_a0",
+          "from": 960,
+          "to": 962,
+          "file": "snapshots/s_beisong_a0.geojson",
+          "overview": "960 — 963 · 陈桥兵变立宋与杯酒释兵权：十国与北汉割据尚存"
+        },
+        {
+          "snapshot": "s_beisong_a",
+          "from": 963,
+          "to": 964,
+          "file": "snapshots/s_beisong_a.geojson",
+          "overview": "963 — 965 · 假道灭虢平荆湖：荆南、武平并入北宋"
+        },
+        {
+          "snapshot": "s_beisong_a2",
+          "from": 965,
+          "to": 970,
+          "file": "snapshots/s_beisong_a2.geojson",
+          "overview": "965 — 971 · 王全斌平蜀：后蜀灭亡，巴蜀并入北宋"
+        },
+        {
+          "snapshot": "s_beisong_a3",
+          "from": 971,
+          "to": 974,
+          "file": "snapshots/s_beisong_a3.geojson",
+          "overview": "971 — 975 · 潘美平定南汉：两广岭南并入北宋"
+        },
+        {
+          "snapshot": "s_beisong_a4",
+          "from": 975,
+          "to": 977,
+          "file": "snapshots/s_beisong_a4.geojson",
+          "overview": "975 — 978 · 曹彬攻克金陵灭南唐：江南、江西、闽北入宋"
+        },
+        {
+          "snapshot": "s_beisong_a5",
+          "from": 978,
+          "to": 978,
+          "file": "snapshots/s_beisong_a5.geojson",
+          "overview": "978 — 979 · 钱俶与陈洪进纳土归宋：江南一统，唯余河东北汉"
+        },
+        {
+          "snapshot": "s_beisong_b0",
+          "from": 979,
+          "to": 1037,
+          "file": "snapshots/s_beisong_b0.geojson",
+          "overview": "979 — 1038 · 高梁河与雍熙北伐、1002 李继迁陷灵州与 1004 澶渊之盟"
+        },
+        {
+          "snapshot": "s_beisong_b",
+          "from": 1038,
+          "to": 1071,
+          "file": "snapshots/s_beisong_b.geojson",
+          "overview": "1038 — 1072 · 元昊建西夏、宋夏三川口与好水川之战及庆历和议：宋辽夏三足鼎立"
+        },
+        {
+          "snapshot": "s_beisong_b1",
+          "from": 1072,
+          "to": 1103,
+          "file": "snapshots/s_beisong_b1.geojson",
+          "overview": "1072 — 1104 · 王安石变法与王韶熙河开边：收复熙河洮岷兰，新置熙河路"
+        },
+        {
+          "snapshot": "s_beisong_b2",
+          "from": 1104,
+          "to": 1114,
+          "file": "snapshots/s_beisong_b2.geojson",
+          "overview": "1104 — 1115 · 崇宁河湟开边：王厚、童贯收复青唐吐蕃，置西宁州、廓州"
+        },
+        {
+          "snapshot": "s_beisong_c",
+          "from": 1115,
+          "to": 1124,
+          "file": "snapshots/s_beisong_c.geojson",
+          "overview": "1115 — 1125 · 阿骨打建金与海上之盟：金军席卷辽土，北宋宣和伐辽"
+        },
+        {
+          "snapshot": "s_beisong_d",
+          "from": 1125,
+          "to": 1126,
+          "file": "snapshots/s_beisong_d.geojson",
+          "overview": "1125 — 1127 · 金灭辽、耶律大石西征建西辽与靖康之变：金军两度南下围汴京"
+        }
+      ]
+    },
+    {
+      "key": "nansong",
+      "title": "南宋",
+      "title_en": "Southern Song",
+      "from": 1127,
+      "to": 1278,
+      "tint": "#3f8f6a",
+      "phases": [
+        {
+          "snapshot": "s_nansong_1127",
+          "from": 1127,
+          "to": 1130,
+          "file": "snapshots/s_nansong_1127.geojson",
+          "overview": "1127 — 1130 · 康王赵构南渡、韩世忠黄天荡阻金，富平之战前南宋仍据关中陕西与襄阳六郡"
+        },
+        {
+          "snapshot": "s_nansong_1130",
+          "from": 1131,
+          "to": 1133,
+          "file": "snapshots/s_nansong_1130.geojson",
+          "overview": "1131 — 1134 · 富平失关中、金立伪齐据中原及襄阳六郡，吴玠和尚原力保巴蜀"
+        },
+        {
+          "snapshot": "s_nansong_a0",
+          "from": 1134,
+          "to": 1140,
+          "file": "snapshots/s_nansong_a0.geojson",
+          "overview": "1134 — 1141 · 岳飞收复襄阳六郡并北伐郾城、颍昌，宋金前线北推至唐邓商州一线"
+        },
+        {
+          "snapshot": "s_nansong_a",
+          "from": 1141,
+          "to": 1205,
+          "file": "snapshots/s_nansong_a.geojson",
+          "overview": "1141 — 1206 · 绍兴和议划淮河—大散关为界、1153 金迁都中都与隆兴和议南北对峙"
+        },
+        {
+          "snapshot": "s_nansong_b0",
+          "from": 1206,
+          "to": 1214,
+          "file": "snapshots/s_nansong_b0.geojson",
+          "overview": "1206 — 1215 · 铁木真统一蒙古建大蒙古国、韩侂胄开禧北伐与嘉定和议"
+        },
+        {
+          "snapshot": "s_nansong_c",
+          "from": 1215,
+          "to": 1226,
+          "file": "snapshots/s_nansong_c.geojson",
+          "overview": "1215 — 1227 · 蒙古攻陷金中都、金宣宗南迁汴京与成吉思汗西征灭西辽"
+        },
+        {
+          "snapshot": "s_nansong_d",
+          "from": 1227,
+          "to": 1233,
+          "file": "snapshots/s_nansong_d.geojson",
+          "overview": "1227 — 1234 · 蒙古灭西夏、三峰山之战与宋蒙联军蔡州灭金：金亡于蔡州"
+        },
+        {
+          "snapshot": "s_nansong_e0",
+          "from": 1234,
+          "to": 1246,
+          "file": "snapshots/s_nansong_e0.geojson",
+          "overview": "1234 — 1247 · 端平入洛、1235 宋蒙全面战争爆发，吐蕃诸部尚未归附"
+        },
+        {
+          "snapshot": "s_nansong_e",
+          "from": 1247,
+          "to": 1252,
+          "file": "snapshots/s_nansong_e.geojson",
+          "overview": "1247 — 1253 · 凉州会盟吐蕃正式归附大蒙古国，宋蒙川陕荆襄拉锯"
+        },
+        {
+          "snapshot": "s_nansong_b",
+          "from": 1253,
+          "to": 1258,
+          "file": "snapshots/s_nansong_b.geojson",
+          "overview": "1253 — 1259 · 忽必烈灭大理与蒙哥汗三路攻宋"
+        },
+        {
+          "snapshot": "s_nansong_1259",
+          "from": 1259,
+          "to": 1270,
+          "file": "snapshots/s_nansong_1259.geojson",
+          "overview": "1259 — 1271 · 1259 钓鱼城蒙哥战死、蒙古据川西北与 1264 设总制院"
+        },
+        {
+          "snapshot": "s_nansong_f",
+          "from": 1271,
+          "to": 1275,
+          "file": "snapshots/s_nansong_f.geojson",
+          "overview": "1271 — 1276 · 忽必烈建国号大元、1273 襄阳陷落与伯颜渡江逼近临安"
+        },
+        {
+          "snapshot": "s_nansong_g",
+          "from": 1276,
+          "to": 1278,
+          "file": "snapshots/s_nansong_g.geojson",
+          "overview": "1276 — 1279 · 文天祥陆秀夫张世杰拥二王闽粤抗元与 1279 崖山海战南宋覆亡"
+        }
+      ]
+    },
+    {
+      "key": "yuan",
+      "title": "元",
+      "title_en": "Yuan",
+      "from": 1279,
+      "to": 1367,
+      "tint": "#4b6587",
+      "phases": [
+        {
+          "snapshot": "s_yuan_a",
+          "from": 1279,
+          "to": 1287,
+          "file": "snapshots/s_yuan_a.geojson",
+          "overview": "1279 — 1287 · 崖山灭宋统一全国、置北庭都护府与征东行省，设总制院辖吐蕃"
+        },
+        {
+          "snapshot": "s_yuan",
+          "from": 1288,
+          "to": 1334,
+          "file": "snapshots/s_yuan.geojson",
+          "overview": "1288 — 1334 · 改总制院为宣政院、置和林（岭北）行省：中书省与诸行省大一统盛世"
+        },
+        {
+          "snapshot": "s_yuan_1335",
+          "from": 1335,
+          "to": 1350,
+          "file": "snapshots/s_yuan_1335.geojson",
+          "overview": "1335 — 1350 · 元朝后期：伊利汗国解体、日本入南北朝，权臣更迭、黄河屡决，脱脱更化"
+        },
+        {
+          "snapshot": "s_yuan_1351",
+          "from": 1351,
+          "to": 1355,
+          "file": "snapshots/s_yuan_1351.geojson",
+          "overview": "1351 — 1355 · 红巾初起：刘福通颍州举义，徐寿辉建天完，张士诚据高邮、方国珍据浙东"
+        },
+        {
+          "snapshot": "s_yuan_b",
+          "from": 1356,
+          "to": 1362,
+          "file": "snapshots/s_yuan_b.geojson",
+          "overview": "1356 — 1362 · 群雄逐鹿：朱元璋克集庆、张士诚据平江，龙凤大宋、陈友谅、明玉珍、方国珍割据"
+        },
+        {
+          "snapshot": "s_yuan_c",
+          "from": 1363,
+          "to": 1366,
+          "file": "snapshots/s_yuan_c.geojson",
+          "overview": "1363 — 1366 · 鄱阳湖决战后朱元璋灭陈友谅：张士诚、方国珍据江浙，陈友定据福建、梁王守云南"
+        },
+        {
+          "snapshot": "s_yuan_1367",
+          "from": 1367,
+          "to": 1367,
+          "file": "snapshots/s_yuan_1367.geojson",
+          "overview": "1367 — 1368 · 朱元璋灭张士诚、降方国珍后誓师北伐：陈友定据福建、明升据蜀、梁王守云南"
+        }
+      ]
+    },
+    {
+      "key": "ming",
+      "title": "明",
+      "title_en": "Ming",
+      "from": 1368,
+      "to": 1643,
+      "tint": "#b23a3a",
+      "phases": [
+        {
+          "snapshot": "s_ming_0a",
+          "from": 1368,
+          "to": 1368,
+          "file": "snapshots/s_ming_0a.geojson"
+        },
+        {
+          "snapshot": "s_ming_0b",
+          "from": 1369,
+          "to": 1370,
+          "file": "snapshots/s_ming_0b.geojson"
+        },
+        {
+          "snapshot": "s_ming_0c",
+          "from": 1371,
+          "to": 1381,
+          "file": "snapshots/s_ming_0c.geojson"
+        },
+        {
+          "snapshot": "s_ming_0d",
+          "from": 1382,
+          "to": 1387,
+          "file": "snapshots/s_ming_0d.geojson"
+        },
+        {
+          "snapshot": "s_ming_a0",
+          "from": 1388,
+          "to": 1406,
+          "file": "snapshots/s_ming_a0.geojson"
+        },
+        {
+          "snapshot": "s_ming_a",
+          "from": 1407,
+          "to": 1408,
+          "file": "snapshots/s_ming_a.geojson"
+        },
+        {
+          "snapshot": "s_ming_1409",
+          "from": 1409,
+          "to": 1426,
+          "file": "snapshots/s_ming_1409.geojson"
+        },
+        {
+          "snapshot": "s_ming_a2",
+          "from": 1427,
+          "to": 1448,
+          "file": "snapshots/s_ming_a2.geojson"
+        },
+        {
+          "snapshot": "s_ming_b0",
+          "from": 1449,
+          "to": 1512,
+          "file": "snapshots/s_ming_b0.geojson"
+        },
+        {
+          "snapshot": "s_ming_b",
+          "from": 1513,
+          "to": 1615,
+          "file": "snapshots/s_ming_b.geojson"
+        },
+        {
+          "snapshot": "s_ming_1616",
+          "from": 1616,
+          "to": 1620,
+          "file": "snapshots/s_ming_1616.geojson"
+        },
+        {
+          "snapshot": "s_ming_c0",
+          "from": 1621,
+          "to": 1635,
+          "file": "snapshots/s_ming_c0.geojson"
+        },
+        {
+          "snapshot": "s_ming_c",
+          "from": 1636,
+          "to": 1642,
+          "file": "snapshots/s_ming_c.geojson"
+        },
+        {
+          "snapshot": "s_ming_c2",
+          "from": 1643,
+          "to": 1643,
+          "file": "snapshots/s_ming_c2.geojson"
+        }
+      ]
+    },
+    {
+      "key": "qing",
+      "title": "清",
+      "title_en": "Qing",
+      "from": 1644,
+      "to": 1911,
+      "tint": "#d4a017",
+      "phases": [
+        {
+          "snapshot": "s_qing_a00",
+          "from": 1644,
+          "to": 1644,
+          "file": "snapshots/s_qing_a00.geojson"
+        },
+        {
+          "snapshot": "s_qing_a0",
+          "from": 1645,
+          "to": 1651,
+          "file": "snapshots/s_qing_a0.geojson"
+        },
+        {
+          "snapshot": "s_qing_1652",
+          "from": 1652,
+          "to": 1660,
+          "file": "snapshots/s_qing_1652.geojson"
+        },
+        {
+          "snapshot": "s_qing_a0b",
+          "from": 1661,
+          "to": 1661,
+          "file": "snapshots/s_qing_a0b.geojson"
+        },
+        {
+          "snapshot": "s_qing_a1",
+          "from": 1662,
+          "to": 1672,
+          "file": "snapshots/s_qing_a1.geojson"
+        },
+        {
+          "snapshot": "s_qing_a",
+          "from": 1673,
+          "to": 1680,
+          "file": "snapshots/s_qing_a.geojson"
+        },
+        {
+          "snapshot": "s_qing_a2",
+          "from": 1681,
+          "to": 1682,
+          "file": "snapshots/s_qing_a2.geojson"
+        },
+        {
+          "snapshot": "s_qing_b1",
+          "from": 1683,
+          "to": 1690,
+          "file": "snapshots/s_qing_b1.geojson"
+        },
+        {
+          "snapshot": "s_qing_b",
+          "from": 1691,
+          "to": 1719,
+          "file": "snapshots/s_qing_b.geojson"
+        },
+        {
+          "snapshot": "s_qing_c",
+          "from": 1720,
+          "to": 1754,
+          "file": "snapshots/s_qing_c.geojson"
+        },
+        {
+          "snapshot": "s_qing_1755",
+          "from": 1755,
+          "to": 1758,
+          "file": "snapshots/s_qing_1755.geojson"
+        },
+        {
+          "snapshot": "s_qing_d",
+          "from": 1759,
+          "to": 1795,
+          "file": "snapshots/s_qing_d.geojson"
+        },
+        {
+          "snapshot": "s_qing_e",
+          "from": 1796,
+          "to": 1852,
+          "file": "snapshots/s_qing_e.geojson"
+        },
+        {
+          "snapshot": "s_qing_e2",
+          "from": 1853,
+          "to": 1857,
+          "file": "snapshots/s_qing_e2.geojson"
+        },
+        {
+          "snapshot": "s_qing_e3",
+          "from": 1858,
+          "to": 1859,
+          "file": "snapshots/s_qing_e3.geojson"
+        },
+        {
+          "snapshot": "s_qing_e4",
+          "from": 1860,
+          "to": 1863,
+          "file": "snapshots/s_qing_e4.geojson"
+        },
+        {
+          "snapshot": "s_qing_f0",
+          "from": 1864,
+          "to": 1875,
+          "file": "snapshots/s_qing_f0.geojson"
+        },
+        {
+          "snapshot": "s_qing_1876",
+          "from": 1876,
+          "to": 1880,
+          "file": "snapshots/s_qing_1876.geojson"
+        },
+        {
+          "snapshot": "s_qing_f",
+          "from": 1881,
+          "to": 1894,
+          "file": "snapshots/s_qing_f.geojson"
+        },
+        {
+          "snapshot": "s_qing_g0",
+          "from": 1895,
+          "to": 1897,
+          "file": "snapshots/s_qing_g0.geojson"
+        },
+        {
+          "snapshot": "s_qing_g",
+          "from": 1898,
+          "to": 1911,
+          "file": "snapshots/s_qing_g.geojson"
+        }
+      ]
+    },
+    {
+      "key": "roc",
+      "title": "中华民国",
+      "title_en": "Republic of China",
+      "from": 1912,
+      "to": 1948,
+      "tint": "#4f6d8f",
+      "phases": [
+        {
+          "snapshot": "s_roc_a0",
+          "from": 1912,
+          "to": 1915,
+          "file": "snapshots/s_roc_a0.geojson"
+        },
+        {
+          "snapshot": "s_roc_w1",
+          "from": 1916,
+          "to": 1919,
+          "file": "snapshots/s_roc_w1.geojson"
+        },
+        {
+          "snapshot": "s_roc_w2",
+          "from": 1920,
+          "to": 1923,
+          "file": "snapshots/s_roc_w2.geojson"
+        },
+        {
+          "snapshot": "s_roc_w3",
+          "from": 1924,
+          "to": 1925,
+          "file": "snapshots/s_roc_w3.geojson"
+        },
+        {
+          "snapshot": "s_roc_w3b",
+          "from": 1926,
+          "to": 1926,
+          "file": "snapshots/s_roc_w3b.geojson"
+        },
+        {
+          "snapshot": "s_roc_w4",
+          "from": 1927,
+          "to": 1927,
+          "file": "snapshots/s_roc_w4.geojson"
+        },
+        {
+          "snapshot": "s_roc_a",
+          "from": 1928,
+          "to": 1930,
+          "file": "snapshots/s_roc_a.geojson"
+        },
+        {
+          "snapshot": "s_roc_b0",
+          "from": 1931,
+          "to": 1931,
+          "file": "snapshots/s_roc_b0.geojson"
+        },
+        {
+          "snapshot": "s_roc",
+          "from": 1932,
+          "to": 1937,
+          "file": "snapshots/s_roc.geojson"
+        },
+        {
+          "snapshot": "s_roc_1938",
+          "from": 1938,
+          "to": 1944,
+          "file": "snapshots/s_roc_1938.geojson"
+        },
+        {
+          "snapshot": "s_roc_c",
+          "from": 1945,
+          "to": 1945,
+          "file": "snapshots/s_roc_c.geojson"
+        },
+        {
+          "snapshot": "s_roc_d",
+          "from": 1946,
+          "to": 1948,
+          "file": "snapshots/s_roc_d.geojson"
+        }
+      ]
+    }
+  ]
+}

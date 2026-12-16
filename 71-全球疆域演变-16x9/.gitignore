@@ -1,0 +1,26 @@
+# 中间产物，全部可由 src/ 重新生成
+.build/
+out/
+
+__pycache__/
+*.pyc
+
+# ============================================================
+# data-extra/ 不入库（2026-12-16）
+#
+# 这 22 个 world_{1492..1880}.geojson 来自 historical-basemaps
+# （aourednik/historical-basemaps，GPL-3.0，上游自述 work in progress）。
+#
+# 为什么不入库：与 69-全球历朝历代便签/.gitignore 里 `data/raw/` 的
+# 排除理由**完全是同一批数据、同一个上游**。那边按「许可不允许再分发」
+# 排除，这边若照常提交，等于用另一个目录名把它公开出去 —— 口径冲突。
+# 本仓库是 public，按更严的那一边执行。
+#
+# 重建方式：这 22 份是 `src/film_cn3.py` 开头注释里提到的 fetch_extra.py 下的，
+#           **但那个脚本目前不在仓库里**（本轮只留下了产物）。要重建就照
+#           `src/fetch_maps.py` 的写法，把 BASE 指向
+#           https://cdn.jsdelivr.net/gh/aourednik/historical-basemaps@master/geojson
+#           再拉 world_{年份}.geojson 即可。
+# 本地文件保留，不受影响。
+# ============================================================
+data-extra/

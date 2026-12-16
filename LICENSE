@@ -1,0 +1,46 @@
+MIT License
+
+Copyright (c) 2026 Jasmine Qian
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+适用范围说明（本说明不改变上面 MIT 条款的效力，只澄清它覆盖到哪些文件）
+
+本仓库内容分三类，许可各不相同：
+
+1. 代码（`**/src/`、`**/lib/`、`tools/`、`.geo/`、`.build/` 下的 .py 脚本）
+   —— MIT，即上面的条款。
+
+2. 本项目自己撰写的文字（各目录 README.md 与 *.md 正文）
+   —— MIT，即上面的条款，可自由引用、改写、商用。
+
+3. 第三方素材（**不属于上述两类，不受 MIT 授权，各自的许可见出处**）
+   —— 图片：`21-中国重要人物/images/`、`64-中国各省市/**/images/`、
+      `67-世界旅游名胜/` 配图等，来源为 Wikimedia Commons / 公有领域，
+      逐张标注见 `21-中国重要人物/附-人物画像图录.md`、
+      `67-世界旅游名胜/12-配图与出处.md`。
+   —— 地理数据：`64-中国各省市/**/geojson/`（DataV.GeoAtlas）、
+      `65-历代疆域演变/data/`（Terrarium 高程、jiangshan-map）、
+      `.geo/ne_110m_land.geojson`（Natural Earth，公有领域）。
+      各目录 README 的「数据来源」一节有完整列表。
+
+   引用或再分发第 3 类素材时，请回到原始出处遵守其许可，
+   **不要援引本文件的 MIT 条款**。

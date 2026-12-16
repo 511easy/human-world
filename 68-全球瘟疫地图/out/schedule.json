@@ -1,0 +1,486 @@
+{
+ "meta": {
+  "bpm": 64.0,
+  "beat_dt": 0.9375,
+  "n_units": 47,
+  "n_events": 36,
+  "music": "无碑.m4a",
+  "duration": 300.0,
+  "min_dur": 2.8125,
+  "max_dur": 10.3125,
+  "n_beats_used": 311,
+  "grid_n": 312
+ },
+ "schedule": [
+  {
+   "kind": "intro",
+   "key": "intro",
+   "t0": 2.8125,
+   "t1": 7.5,
+   "y0": -430.0,
+   "y1": -430.0,
+   "chapter": null,
+   "event": null
+  },
+  {
+   "kind": "chapter",
+   "key": "c1",
+   "t0": 7.5,
+   "t1": 11.25,
+   "y0": -430.0,
+   "y1": -430.0,
+   "chapter": "c1",
+   "event": null
+  },
+  {
+   "kind": "event",
+   "key": "ath430",
+   "t0": 11.25,
+   "t1": 16.875,
+   "y0": -430.0,
+   "y1": -426.0,
+   "chapter": "c1",
+   "event": "ath430"
+  },
+  {
+   "kind": "event",
+   "key": "rome165",
+   "t0": 16.875,
+   "t1": 25.3125,
+   "y0": 165.0,
+   "y1": 180.0,
+   "chapter": "c1",
+   "event": "rome165"
+  },
+  {
+   "kind": "event",
+   "key": "rome249",
+   "t0": 25.3125,
+   "t1": 32.8125,
+   "y0": 249.0,
+   "y1": 262.0,
+   "chapter": "c1",
+   "event": "rome249"
+  },
+  {
+   "kind": "chapter",
+   "key": "c2",
+   "t0": 32.8125,
+   "t1": 35.625,
+   "y0": 541.0,
+   "y1": 541.0,
+   "chapter": "c2",
+   "event": null
+  },
+  {
+   "kind": "event",
+   "key": "just541",
+   "t0": 35.625,
+   "t1": 45.0,
+   "y0": 541.0,
+   "y1": 549.0,
+   "chapter": "c2",
+   "event": "just541"
+  },
+  {
+   "kind": "event",
+   "key": "japan737",
+   "t0": 45.0,
+   "t1": 52.5,
+   "y0": 735.0,
+   "y1": 737.0,
+   "chapter": "c2",
+   "event": "japan737"
+  },
+  {
+   "kind": "chapter",
+   "key": "c3",
+   "t0": 52.5,
+   "t1": 55.3125,
+   "y0": 750.0,
+   "y1": 750.0,
+   "chapter": "c3",
+   "event": null
+  },
+  {
+   "kind": "event",
+   "key": "song1049",
+   "t0": 55.3125,
+   "t1": 60.9375,
+   "y0": 1049.0,
+   "y1": 1094.0,
+   "chapter": "c3",
+   "event": "song1049"
+  },
+  {
+   "kind": "event",
+   "key": "kaifeng1232",
+   "t0": 60.9375,
+   "t1": 67.5,
+   "y0": 1232.0,
+   "y1": 1232.0,
+   "chapter": "c3",
+   "event": "kaifeng1232"
+  },
+  {
+   "kind": "chapter",
+   "key": "c4",
+   "t0": 67.5,
+   "t1": 70.3125,
+   "y0": 1346.0,
+   "y1": 1346.0,
+   "chapter": "c4",
+   "event": null
+  },
+  {
+   "kind": "event",
+   "key": "issyk1338",
+   "t0": 70.3125,
+   "t1": 75.9375,
+   "y0": 1346.0,
+   "y1": 1346.0,
+   "chapter": "c4",
+   "event": "issyk1338"
+  },
+  {
+   "kind": "event",
+   "key": "black1346",
+   "t0": 75.9375,
+   "t1": 86.25,
+   "y0": 1346.0,
+   "y1": 1353.0,
+   "chapter": "c4",
+   "event": "black1346"
+  },
+  {
+   "kind": "chapter",
+   "key": "c5",
+   "t0": 86.25,
+   "t1": 89.0625,
+   "y0": 1493.0,
+   "y1": 1493.0,
+   "chapter": "c5",
+   "event": null
+  },
+  {
+   "kind": "event",
+   "key": "americas1493",
+   "t0": 89.0625,
+   "t1": 95.625,
+   "y0": 1493.0,
+   "y1": 1518.0,
+   "chapter": "c5",
+   "event": "americas1493"
+  },
+  {
+   "kind": "event",
+   "key": "mexico1520",
+   "t0": 95.625,
+   "t1": 104.0625,
+   "y0": 1518.0,
+   "y1": 1520.0,
+   "chapter": "c5",
+   "event": "mexico1520"
+  },
+  {
+   "kind": "event",
+   "key": "americas1600",
+   "t0": 104.0625,
+   "t1": 114.375,
+   "y0": 1545.0,
+   "y1": 1650.0,
+   "chapter": "c5",
+   "event": "americas1600"
+  },
+  {
+   "kind": "chapter",
+   "key": "c6",
+   "t0": 114.375,
+   "t1": 117.1875,
+   "y0": 1650.0,
+   "y1": 1650.0,
+   "chapter": "c6",
+   "event": null
+  },
+  {
+   "kind": "event",
+   "key": "italy1629",
+   "t0": 117.1875,
+   "t1": 124.6875,
+   "y0": 1650.0,
+   "y1": 1650.0,
+   "chapter": "c6",
+   "event": "italy1629"
+  },
+  {
+   "kind": "event",
+   "key": "beijing1641",
+   "t0": 124.6875,
+   "t1": 131.25,
+   "y0": 1650.0,
+   "y1": 1650.0,
+   "chapter": "c6",
+   "event": "beijing1641"
+  },
+  {
+   "kind": "event",
+   "key": "london1665",
+   "t0": 131.25,
+   "t1": 136.875,
+   "y0": 1665.0,
+   "y1": 1665.0,
+   "chapter": "c6",
+   "event": "london1665"
+  },
+  {
+   "kind": "event",
+   "key": "marseille1720",
+   "t0": 136.875,
+   "t1": 143.4375,
+   "y0": 1720.0,
+   "y1": 1722.0,
+   "chapter": "c6",
+   "event": "marseille1720"
+  },
+  {
+   "kind": "event",
+   "key": "moscow1771",
+   "t0": 143.4375,
+   "t1": 149.0625,
+   "y0": 1770.0,
+   "y1": 1772.0,
+   "chapter": "c6",
+   "event": "moscow1771"
+  },
+  {
+   "kind": "chapter",
+   "key": "c7",
+   "t0": 149.0625,
+   "t1": 152.8125,
+   "y0": 1817.0,
+   "y1": 1817.0,
+   "chapter": "c7",
+   "event": null
+  },
+  {
+   "kind": "event",
+   "key": "cholera1817",
+   "t0": 152.8125,
+   "t1": 159.375,
+   "y0": 1817.0,
+   "y1": 1824.0,
+   "chapter": "c7",
+   "event": "cholera1817"
+  },
+  {
+   "kind": "event",
+   "key": "snow1854",
+   "t0": 159.375,
+   "t1": 164.0625,
+   "y0": 1854.0,
+   "y1": 1854.0,
+   "chapter": "c7",
+   "event": "snow1854"
+  },
+  {
+   "kind": "event",
+   "key": "yunnan1855",
+   "t0": 164.0625,
+   "t1": 170.625,
+   "y0": 1855.0,
+   "y1": 1873.0,
+   "chapter": "c7",
+   "event": "yunnan1855"
+  },
+  {
+   "kind": "event",
+   "key": "flu1889",
+   "t0": 170.625,
+   "t1": 178.125,
+   "y0": 1889.0,
+   "y1": 1890.0,
+   "chapter": "c7",
+   "event": "flu1889"
+  },
+  {
+   "kind": "event",
+   "key": "hamburg1892",
+   "t0": 178.125,
+   "t1": 182.8125,
+   "y0": 1892.0,
+   "y1": 1892.0,
+   "chapter": "c7",
+   "event": "hamburg1892"
+  },
+  {
+   "kind": "event",
+   "key": "hk1894",
+   "t0": 182.8125,
+   "t1": 187.5,
+   "y0": 1894.0,
+   "y1": 1894.0,
+   "chapter": "c7",
+   "event": "hk1894"
+  },
+  {
+   "kind": "event",
+   "key": "india1896",
+   "t0": 187.5,
+   "t1": 196.875,
+   "y0": 1896.0,
+   "y1": 1910.0,
+   "chapter": "c7",
+   "event": "india1896"
+  },
+  {
+   "kind": "event",
+   "key": "manchuria1910",
+   "t0": 196.875,
+   "t1": 202.5,
+   "y0": 1910.0,
+   "y1": 1911.0,
+   "chapter": "c7",
+   "event": "manchuria1910"
+  },
+  {
+   "kind": "chapter",
+   "key": "c8",
+   "t0": 202.5,
+   "t1": 205.3125,
+   "y0": 1918.0,
+   "y1": 1918.0,
+   "chapter": "c8",
+   "event": null
+  },
+  {
+   "kind": "event",
+   "key": "flu1918",
+   "t0": 205.3125,
+   "t1": 215.625,
+   "y0": 1918.0,
+   "y1": 1920.0,
+   "chapter": "c8",
+   "event": "flu1918"
+  },
+  {
+   "kind": "event",
+   "key": "flu1957",
+   "t0": 215.625,
+   "t1": 223.125,
+   "y0": 1957.0,
+   "y1": 1958.0,
+   "chapter": "c8",
+   "event": "flu1957"
+  },
+  {
+   "kind": "event",
+   "key": "meningitis1967",
+   "t0": 223.125,
+   "t1": 229.6875,
+   "y0": 1967.0,
+   "y1": 1967.0,
+   "chapter": "c8",
+   "event": "meningitis1967"
+  },
+  {
+   "kind": "event",
+   "key": "flu1968",
+   "t0": 229.6875,
+   "t1": 237.1875,
+   "y0": 1968.0,
+   "y1": 1969.0,
+   "chapter": "c8",
+   "event": "flu1968"
+  },
+  {
+   "kind": "event",
+   "key": "smallpox1980",
+   "t0": 237.1875,
+   "t1": 242.8125,
+   "y0": 1977.0,
+   "y1": 1980.0,
+   "chapter": "c8",
+   "event": "smallpox1980"
+  },
+  {
+   "kind": "chapter",
+   "key": "c9",
+   "t0": 242.8125,
+   "t1": 245.625,
+   "y0": 1981.0,
+   "y1": 1981.0,
+   "chapter": "c9",
+   "event": null
+  },
+  {
+   "kind": "event",
+   "key": "hiv1981",
+   "t0": 245.625,
+   "t1": 255.9375,
+   "y0": 1981.0,
+   "y1": 2002.0,
+   "chapter": "c9",
+   "event": "hiv1981"
+  },
+  {
+   "kind": "event",
+   "key": "sars2003",
+   "t0": 255.9375,
+   "t1": 260.625,
+   "y0": 2002.0,
+   "y1": 2003.0,
+   "chapter": "c9",
+   "event": "sars2003"
+  },
+  {
+   "kind": "event",
+   "key": "h1n12009",
+   "t0": 260.625,
+   "t1": 267.1875,
+   "y0": 2009.0,
+   "y1": 2010.0,
+   "chapter": "c9",
+   "event": "h1n12009"
+  },
+  {
+   "kind": "event",
+   "key": "ebola2014",
+   "t0": 267.1875,
+   "t1": 271.875,
+   "y0": 2014.0,
+   "y1": 2016.0,
+   "chapter": "c9",
+   "event": "ebola2014"
+  },
+  {
+   "kind": "event",
+   "key": "covid2019",
+   "t0": 271.875,
+   "t1": 280.3125,
+   "y0": 2019.0,
+   "y1": 2023.0,
+   "chapter": "c9",
+   "event": "covid2019"
+  },
+  {
+   "kind": "event",
+   "key": "today",
+   "t0": 280.3125,
+   "t1": 288.75,
+   "y0": 2023.0,
+   "y1": 2023.0,
+   "chapter": "c9",
+   "event": "today"
+  },
+  {
+   "kind": "outro",
+   "key": "outro",
+   "t0": 288.75,
+   "t1": 294.375,
+   "y0": 2023.0,
+   "y1": 2023.0,
+   "chapter": null,
+   "event": null
+  }
+ ]
+}

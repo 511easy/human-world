@@ -1,0 +1,108 @@
+.build/
+dist/
+.DS_Store
+.swiftpm/
+*.xcuserstate
+.idea/
+examples/
+my-songs/
+__pycache__/
+*.pyc
+
+# Python 虚拟环境
+.venv/
+venv/
+
+# 视频工程的中间产物：可随时用脚本重出，不进仓库
+# （成片 mp4 与 srt 仍然提交，方便直接看）
+# ↑ 2026-12-16 起作废：见下面的「视频与音频文件一律不入库」一节。
+06-隋/video/final/segs*/
+06-隋/video/final/_v*.mp4
+06-隋/video/subs/
+06-隋/video/subs_short/
+06-隋/video/audio/*.wav
+06-隋/video/out/*.npy
+06-隋/video/__pycache__/
+
+# 口播的中间产物：逐句 mp3/wav 可随时重合成
+06-隋/video/voice/seg/
+06-隋/video/voice/test/
+06-隋/video/voice/_ocr_tmp.png
+
+# GitHub 单文件硬上限 100 MiB。
+# 未压缩的 300 秒成片约 105 MiB，推不上去；仓库里只留压缩版（约 60 MiB）。
+# 本地原片保留，不入库。
+06-隋/video/final/_video_only.mp4
+06-隋/video/final/隋-三十七年-有声版.mp4
+
+06-隋/video/final/隋-三十七年-有声版-Xiaoxiao.mp4
+
+
+*.wav
+
+# ============================================================
+# 视频与音频文件一律不入库（2026-12-16）
+#
+# 理由：成片动辄几十 MB，单个 900 秒长版 49 MB、便签册 64 MB，
+# 仓库 .git 已经涨到 1.8 GB。视频是可再生的派生产物，不是源码。
+#
+# 不入库的东西记在 `assets-offline.md` —— 那台机器上哪个目录有哪些文件、
+# 多大、多长、什么时候生成的，都在里面查。
+#
+# 注意：已入库的视频**只从索引移除，磁盘文件保留**。
+# 恢复跟踪：git add -f <path>
+# ============================================================
+*.mp4
+*.m4v
+*.mov
+*.mkv
+*.avi
+*.wmv
+*.flv
+*.webm
+*.mpg
+*.mpeg
+*.ogv
+# .ts 同时是 TypeScript 的扩展名。本仓库是 Python + Markdown，目前没有 .ts 源文件，
+# 所以这条按「MPEG-TS 视频流」理解。若将来引入 TypeScript，请把这条删掉。
+*.ts
+*.m2ts
+*.mts
+*.3gp
+*.rmvb
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.ogg
+*.opus
+
+# ============================================================
+# 图片文件一律不入库（2026-12-16）
+#
+# 理由：要推到 public 仓库，图片占绝对大头 —— 464 张 PNG 共 474.6 MB，
+# 其中 435.6 MB 集中在 64-中国各省市的省册配图（单张 3–4 MB 的
+# 2730×3167 RGBA matplotlib 输出），jpg 另有 60.2 MB。
+# 排除图片后入库体积从 586.9 MB 降到约 52 MB。
+#
+# 另一层原因：这些图大多不是本项目原创 —— 21 的人物画像是维基共享
+# 资源的公有领域真迹扫描，67 的配图来自 Wikimedia Commons，省册用的
+# 是与 DataV.GeoAtlas / Terrarium 高程派生的图。public 仓库里成批
+# 再分发第三方图像，逐张核对许可的成本高于收益。
+#
+# 后果（已知并接受）：各目录 README.md 里的 ![](...) 图片链接在
+# GitHub 上会显示为破图。若日后要恢复，把对应文件 git add -f 即可。
+#
+# 注意：**本地文件全部保留**，只是不再进 Git。
+# ============================================================
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.bmp
+*.tif
+*.tiff
+*.svg
+*.ico
+

@@ -1,0 +1,6 @@
+# 底图与成片可由 src/ 重新生成
+out/*.png
+out/*.mp4
+out/*.npy
+__pycache__/
+*.pyc

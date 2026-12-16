@@ -1,0 +1,17 @@
+# 中间产物，全部可由 src/ 重新生成
+.build/
+
+# historical-basemaps 快照：GPL-3.0，且上游声明 "work in progress"。
+# 33 MB，靠 `python src/fetch_maps.py` 重建，不进仓库。
+data/raw/
+
+__pycache__/
+*.pyc
+
+# 中间版本的成片：可重出。
+# **最终成片要进仓库**（63.6 MB，低于 GitHub 100 MB 硬上限），
+# 所以下面只排除调试过程留下的中间版本。
+# 注：这里只排除，不删除；本地文件仍在。
+out/全球历朝历代便签-定稿.mp4
+out/_*.txt
+out/stills/

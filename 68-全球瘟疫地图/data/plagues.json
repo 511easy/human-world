@@ -1,0 +1,319 @@
+{
+  "meta": {
+    "title": "全球瘟疫与人口",
+    "subtitle": "前 430 — 2023 · 什么病 · 在哪 · 死了多少 · 人口从多少到多少",
+    "range": [-430, 2023],
+    "source": "53-瘟疫与传染病/README.md 1.1–1.9 总表",
+    "note": "所有古代数字是量级，不是数值；〔争议〕跟着证据走，不跟着年份走。"
+  },
+
+  "chapters": [
+    {"id": "c1", "name": "古典", "sub": "瘟疫第一次被写进史书", "from": -430, "to": 500},
+    {"id": "c2", "name": "第一次鼠疫大流行", "sub": "查士丁尼瘟疫 · 541 – 750", "from": 541, "to": 750},
+    {"id": "c3", "name": "中古", "sub": "记录的空白 · 750 – 1346", "from": 750, "to": 1346},
+    {"id": "c4", "name": "第二次鼠疫大流行", "sub": "黑死病 · 1346 – 1500", "from": 1346, "to": 1500},
+    {"id": "c5", "name": "美洲", "sub": "人类史上最大的一次人口灾难 · −90%", "from": 1493, "to": 1650},
+    {"id": "c6", "name": "鼠疫余波", "sub": "检疫、死亡周报与统计学 · 1629 – 1850", "from": 1629, "to": 1850},
+    {"id": "c7", "name": "蒸汽时代", "sub": "霍乱、第三次鼠疫与第一次全球流感 · 1817 – 1911", "from": 1817, "to": 1911},
+    {"id": "c8", "name": "全球同步", "sub": "呼吸道、疫苗与消灭 · 1918 – 1980", "from": 1918, "to": 1980},
+    {"id": "c9", "name": "当代", "sub": "4,200 万与 1,500 万 · 1981 – 2023", "from": 1981, "to": 2023}
+  ],
+
+  "events": [
+    {
+      "id": "ath430", "chapter": "c1", "year0": -430, "year1": -426,
+      "lon": 23.73, "lat": 37.98, "place": "雅典", "disease": "伤寒 / 麻疹", "doubt": true,
+      "family": "other", "deaths_lo": 75000, "deaths": "7.5 万 – 10 万",
+      "pop": {"label": "阿提卡", "before": 300000, "after": 210000},
+      "grade": "B",
+      "caption": "修昔底德亲历并记下症状。伯罗奔尼撒战争第二年，雅典约四分之一人口死亡，病原至今无定论。"
+    },
+    {
+      "id": "rome165", "chapter": "c1", "year0": 165, "year1": 180,
+      "lon": 12.50, "lat": 41.90, "place": "罗马帝国", "disease": "天花 / 麻疹", "doubt": true,
+      "family": "smallpox", "deaths_lo": 5000000, "deaths": "约 500 万",
+      "pop": {"label": "罗马帝国", "before": 65000000, "after": 60000000},
+      "grade": "C",
+      "caption": "「安东尼瘟疫」。帝国由盛转衰的常用论据 —— 但病原没有定论，数字也只是合理推断。"
+    },
+    {
+      "id": "rome249", "chapter": "c1", "year0": 249, "year1": 262,
+      "lon": 12.50, "lat": 41.90, "place": "罗马帝国", "disease": "出血热 / 麻疹", "doubt": true,
+      "family": "other", "deaths_lo": 500000, "deaths": "不明（教会记「每日五千」）",
+      "pop": null,
+      "grade": "D",
+      "caption": "「西普里安瘟疫」。连死亡人数都没有 —— 这是本册里证据最弱的一档，标出来正好说明「D」意味着什么。"
+    },
+    {
+      "id": "just541", "chapter": "c2", "year0": 541, "year1": 549,
+      "lon": 28.98, "lat": 41.01, "place": "君士坦丁堡 / 地中海", "disease": "鼠疫",
+      "family": "plague", "deaths_lo": 25000000, "deaths": "2,500 万 – 5,000 万",
+      "pop": {"label": "地中海世界", "before": 60000000, "after": 35000000},
+      "grade": "B",
+      "caption": "从埃及的尼罗河粮船北上。之后间歇复发约 18 轮，持续到 750 年前后 —— 拜占庭再没回到 6 世纪初的规模。"
+    },
+    {
+      "id": "japan737", "chapter": "c2", "year0": 735, "year1": 737,
+      "lon": 135.80, "lat": 34.70, "place": "日本", "disease": "天花",
+      "family": "smallpox", "deaths_lo": 1250000, "deaths": "人口 −25% ~ −35%",
+      "pop": {"label": "日本", "before": 5000000, "after": 3400000},
+      "grade": "B",
+      "caption": "天平大疫，日本史上最重的一次；自朝鲜半岛传入。此后一千年，天花在这座岛上从未离开。"
+    },
+    {
+      "id": "song1049", "chapter": "c3", "year0": 1049, "year1": 1094,
+      "lon": 114.30, "lat": 34.80, "place": "宋 · 开封", "disease": "大疫（病原不明）", "doubt": true,
+      "family": "other", "deaths_lo": 50000, "deaths": "不明",
+      "pop": null,
+      "grade": "C",
+      "caption": "《宋史》里的「大疫」：有年份、有地点，没有病原，也没有死亡数。这一章之所以看起来「空」，是因为史料本身空。"
+    },
+    {
+      "id": "kaifeng1232", "chapter": "c3", "year0": 1232, "year1": 1232,
+      "lon": 114.30, "lat": 34.80, "place": "金 · 汴京", "disease": "鼠疫 / 斑疹伤寒", "doubt": true,
+      "family": "plague", "deaths_lo": 300000, "deaths": "数十万（「九十余万」是虚数）",
+      "pop": {"label": "汴京", "before": 1000000, "after": 400000},
+      "grade": "C",
+      "caption": "蒙古围城，城内大疫，攻城方也疫。汴京从此不再是大城市 —— 这一条比死亡数字更可靠。"
+    },
+    {
+      "id": "issyk1338", "chapter": "c4", "year0": 1338, "year1": 1339,
+      "lon": 76.20, "lat": 42.45, "place": "中亚 · 伊塞克湖", "disease": "鼠疫（起源地）",
+      "family": "plague", "deaths_lo": 50000, "deaths": "当地墓志铭记「瘟疫」",
+      "pop": null,
+      "grade": "A",
+      "caption": "2022 年，从天山一带 1338–1339 年的墓葬里检出早期鼠疫耶尔森菌谱系 —— 第二次大流行的起点定在这里，是古 DNA 定的，不是猜的。"
+    },
+    {
+      "id": "black1346", "chapter": "c4", "year0": 1346, "year1": 1353,
+      "lon": 35.40, "lat": 45.03, "place": "卡法 → 欧亚非", "disease": "鼠疫",
+      "family": "plague", "deaths_lo": 75000000, "deaths": "7,500 万 – 2 亿",
+      "pop": {"label": "欧洲", "before": 80000000, "after": 50000000},
+      "grade": "B",
+      "caption": "卡法围城 → 热那亚商船 → 西西里 → 全欧。欧洲死 1/3–1/2，人口用了 150 年才恢复；埃及到 19 世纪才恢复。",
+      "route": [[15.55, 38.19, 0.22], [12.30, 45.40, 0.42], [-0.13, 51.51, 0.62], [31.20, 30.05, 0.82]]
+    },
+    {
+      "id": "americas1493", "chapter": "c5", "year0": 1493, "year1": 1520,
+      "lon": -70.00, "lat": 19.00, "place": "加勒比 · 伊斯帕尼奥拉", "disease": "天花 · 麻疹 · 流感",
+      "family": "smallpox", "deaths_lo": 200000, "deaths": "原住民数十年内近乎归零",
+      "pop": {"label": "伊斯帕尼奥拉原住民", "before": 300000, "after": 20000},
+      "grade": "B",
+      "caption": "哥伦布第二次航行带入。隔绝 1.5 万年的人群，对天花、麻疹、流感零免疫 —— 加勒比的泰诺人基本消失。",
+      "route": [[-5.70, 40.40, 0.30]]
+    },
+    {
+      "id": "mexico1520", "chapter": "c5", "year0": 1518, "year1": 1520,
+      "lon": -99.10, "lat": 19.40, "place": "墨西哥中部 · 阿兹特克", "disease": "天花",
+      "family": "smallpox", "deaths_lo": 5000000, "deaths": "单次 500 万 – 800 万",
+      "pop": {"label": "墨西哥中部", "before": 25000000, "after": 17000000},
+      "grade": "C",
+      "caption": "西班牙人还没到，天花先到。皇帝库伊特拉瓦克死于其中 —— 帝国在军队抵达前就崩了。"
+    },
+    {
+      "id": "americas1600", "chapter": "c5", "year0": 1545, "year1": 1650,
+      "lon": -75.00, "lat": 5.00, "place": "美洲（总账）", "disease": "天花 · 麻疹 · 流感 · cocoliztli",
+      "family": "smallpox", "deaths_lo": 50000000, "deaths": "5,000 万 – 6,000 万 → 500 万 – 600 万",
+      "pop": {"label": "美洲", "before": 55000000, "after": 5500000},
+      "grade": "B",
+      "caption": "−90%。不是病菌更毒，是「无免疫 × 社会被打崩 × 没人能照顾病人」三件事相乘；里面还混着屠杀、矿山与迁移。"
+    },
+    {
+      "id": "italy1629", "chapter": "c6", "year0": 1629, "year1": 1631,
+      "lon": 12.30, "lat": 45.40, "place": "意大利 · 米兰 / 威尼斯", "disease": "鼠疫",
+      "family": "plague", "deaths_lo": 1000000, "deaths": "约 100 万",
+      "pop": {"label": "意大利北部", "before": 4000000, "after": 3000000},
+      "grade": "B",
+      "caption": "三十年战争的军队把鼠疫带进北意大利。这是欧洲最后一次由战争直接引爆的大疫。"
+    },
+    {
+      "id": "beijing1641", "chapter": "c6", "year0": 1633, "year1": 1644,
+      "lon": 116.40, "lat": 39.90, "place": "明 · 北京", "disease": "鼠疫",
+      "family": "plague", "deaths_lo": 200000, "deaths": "北京约 20 万",
+      "pop": {"label": "北京", "before": 800000, "after": 600000},
+      "grade": "B",
+      "caption": "1633 山西 → 1640 华北 → 1643 北京 → 1644 李自成入城。鼠疫没有推翻明朝，但它把守军与税源同时削掉了。"
+    },
+    {
+      "id": "london1665", "chapter": "c6", "year0": 1665, "year1": 1665,
+      "lon": -0.13, "lat": 51.51, "place": "英格兰 · 伦敦", "disease": "鼠疫",
+      "family": "plague", "deaths_lo": 70000, "deaths": "7 万 – 10 万",
+      "pop": {"label": "伦敦", "before": 460000, "after": 370000},
+      "grade": "A",
+      "caption": "「伦敦大瘟疫」。佩皮斯日记、死亡周报 —— 鼠疫的遗产里有一项是「人类学会了数人」：格朗特 1662 年《死亡表观察》。"
+    },
+    {
+      "id": "marseille1720", "chapter": "c6", "year0": 1720, "year1": 1722,
+      "lon": 5.37, "lat": 43.30, "place": "法国 · 马赛", "disease": "鼠疫",
+      "family": "plague", "deaths_lo": 100000, "deaths": "约 10 万（人口 −30% ~ −50%）",
+      "pop": {"label": "马赛", "before": 120000, "after": 60000},
+      "grade": "B",
+      "caption": "西欧最后一次大规模鼠疫。此后欧洲的鼠疫只剩零星的港口输入。"
+    },
+    {
+      "id": "moscow1771", "chapter": "c6", "year0": 1770, "year1": 1772,
+      "lon": 37.60, "lat": 55.75, "place": "俄国 · 莫斯科", "disease": "鼠疫",
+      "family": "plague", "deaths_lo": 50000, "deaths": "5 万 – 10 万",
+      "pop": {"label": "莫斯科", "before": 250000, "after": 180000},
+      "grade": "B",
+      "caption": "引发 1771 年莫斯科起义：民众砸烂隔离区、杀死主教 —— 防疫第一次成为「国家和城市贫民对立」的事件。"
+    },
+    {
+      "id": "cholera1817", "chapter": "c7", "year0": 1817, "year1": 1824,
+      "lon": 88.36, "lat": 22.57, "place": "印度 · 加尔各答", "disease": "霍乱（第一次大流行）",
+      "family": "cholera", "deaths_lo": 150000, "deaths": "死亡不明（历次均为数十万级）",
+      "pop": null,
+      "grade": "C",
+      "caption": "从恒河三角洲出海。此后每一次航运提速都带来新一次大流行：蒸汽船、1869 苏伊士、1961 喷气机。",
+      "route": [[100.50, 13.70, 0.28], [43.10, 12.80, 0.55], [-0.13, 51.51, 0.82], [-74.00, 40.70, 0.95]]
+    },
+    {
+      "id": "snow1854", "chapter": "c7", "year0": 1854, "year1": 1854,
+      "lon": -0.1368, "lat": 51.5137, "place": "伦敦 · 宽街水泵", "disease": "霍乱",
+      "family": "cholera", "deaths_lo": 616, "deaths": "10 天内 500 余人",
+      "pop": null,
+      "grade": "A",
+      "caption": "斯诺把每一个死者标在地图上，锁定宽街水泵：霍乱经水传播，不是「瘴气」。现代流行病学的第一张地图。"
+    },
+    {
+      "id": "yunnan1855", "chapter": "c7", "year0": 1855, "year1": 1873,
+      "lon": 100.50, "lat": 25.30, "place": "中国 · 云南", "disease": "鼠疫（第三次大流行起点）",
+      "family": "plague", "deaths_lo": 100000, "deaths": "起点，数字不明",
+      "pop": null,
+      "grade": "B",
+      "caption": "回民起义期间暴发。四十年后，从这里的鼠疫走进香港、印度、旧金山 —— 第三次大流行开始了。"
+    },
+    {
+      "id": "flu1889", "chapter": "c7", "year0": 1889, "year1": 1890,
+      "lon": 37.60, "lat": 55.75, "place": "俄国 → 全球", "disease": "流感（H2 系）",
+      "family": "flu", "deaths_lo": 1000000, "deaths": "约 100 万",
+      "pop": null,
+      "grade": "B",
+      "caption": "首例「铁路 + 轮船」全球同步的流感。从这一年起，一场呼吸道疾病可以在几个月内走遍所有大陆。",
+      "route": [[-0.13, 51.51, 0.4], [-74.00, 40.70, 0.7]]
+    },
+    {
+      "id": "hamburg1892", "chapter": "c7", "year0": 1892, "year1": 1892,
+      "lon": 9.99, "lat": 53.55, "place": "德国 · 汉堡", "disease": "霍乱",
+      "family": "cholera", "deaths_lo": 8600, "deaths": "8,600",
+      "pop": {"label": "汉堡", "before": 640000, "after": 631400},
+      "grade": "A",
+      "caption": "同城两区，一边沙滤水、一边不过滤，死亡率差约 10 倍。霍乱是被水管打败的，不是被药打败的。"
+    },
+    {
+      "id": "hk1894", "chapter": "c7", "year0": 1894, "year1": 1894,
+      "lon": 114.17, "lat": 22.30, "place": "香港", "disease": "鼠疫",
+      "family": "plague", "deaths_lo": 2500, "deaths": "数千",
+      "pop": null,
+      "grade": "A",
+      "caption": "耶尔森分离出鼠疫杆菌。现代鼠疫学、以及「蚤—鼠—人」这条链条，都从这一年开始。"
+    },
+    {
+      "id": "india1896", "chapter": "c7", "year0": 1896, "year1": 1930,
+      "lon": 72.80, "lat": 19.00, "place": "英属印度 · 孟买等", "disease": "鼠疫",
+      "family": "plague", "deaths_lo": 12000000, "deaths": "约 1,200 万",
+      "pop": {"label": "英属印度", "before": 300000000, "after": 288000000},
+      "grade": "A",
+      "caption": "第三次大流行的主战场。差别不在医学，在「政府愿不愿意把资源花在殖民地穷人身上」。"
+    },
+    {
+      "id": "manchuria1910", "chapter": "c7", "year0": 1910, "year1": 1911,
+      "lon": 126.60, "lat": 45.75, "place": "中国 · 东北", "disease": "肺鼠疫",
+      "family": "plague", "deaths_lo": 45000, "deaths": "4.2 万 – 6 万",
+      "pop": {"label": "东北", "before": 15000000, "after": 14940000},
+      "grade": "A",
+      "caption": "伍连德：解剖尸体、伍氏口罩、封锁铁路、除夕焚尸。人类第一次用「国家能力」赢下一场大瘟疫 —— 时在清亡前一年。"
+    },
+    {
+      "id": "flu1918", "chapter": "c8", "year0": 1918, "year1": 1920,
+      "lon": -96.00, "lat": 39.00, "place": "全球（起源〔争议〕）", "disease": "流感 H1N1",
+      "family": "flu", "deaths_lo": 50000000, "deaths": "5,000 万 – 1 亿",
+      "share": {"deaths": 50000000, "world": 1800000000},
+      "grade": "B", "scope": "global",
+      "caption": "三波，青壮年死得最多（W 型曲线）。印度一国死 1,200 万 – 2,000 万 —— 死的正是「劳动力 + 父母 + 士兵」这一层。"
+    },
+    {
+      "id": "flu1957", "chapter": "c8", "year0": 1957, "year1": 1958,
+      "lon": 106.70, "lat": 26.60, "place": "中国 · 贵州 → 全球", "disease": "流感 H2N2",
+      "family": "flu", "deaths_lo": 1000000, "deaths": "100 万 – 400 万",
+      "pop": null,
+      "grade": "B",
+      "caption": "「亚洲流感」。中国南方是流感病毒与禽类的交汇带：稻田、猪、鸭、人共存，是病毒重组的天然实验室。",
+      "route": [[-0.13, 51.51, 0.45], [-74.00, 40.70, 0.75]]
+    },
+    {
+      "id": "meningitis1967", "chapter": "c8", "year0": 1967, "year1": 1967,
+      "lon": 116.40, "lat": 39.90, "place": "中国", "disease": "流行性脑脊髓膜炎",
+      "family": "other", "deaths_lo": 100000, "deaths": "约 300 万病例，十余万死",
+      "pop": null,
+      "grade": "B",
+      "caption": "全球最大一次流脑流行。发生在「文革」期间，所以几乎没有人讲它 —— 记录密度跟着行政走，也跟着叙事走。"
+    },
+    {
+      "id": "flu1968", "chapter": "c8", "year0": 1968, "year1": 1969,
+      "lon": 114.17, "lat": 22.30, "place": "中国 · 香港 → 全球", "disease": "流感 H3N2",
+      "family": "flu", "deaths_lo": 1000000, "deaths": "约 100 万",
+      "pop": null,
+      "grade": "B",
+      "caption": "「香港流感」，老年人为主。H3N2 至今仍在每年的季节性流感里循环。",
+      "route": [[-0.13, 51.51, 0.45], [-74.00, 40.70, 0.75]]
+    },
+    {
+      "id": "smallpox1980", "chapter": "c8", "year0": 1977, "year1": 1980,
+      "lon": 45.30, "lat": 2.03, "place": "全球 · 索马里最后一例", "disease": "天花（被消灭）",
+      "family": "smallpox", "deaths_lo": 30000, "deaths": "20 世纪累计 3 亿 – 5 亿",
+      "pop": null,
+      "grade": "A", "tone": "victory",
+      "caption": "1977 年 10 月 26 日最后一例自然感染，1980 年 5 月 8 日 WHO 宣布消灭。七千年里一直在，人类用 180 年把它删掉了。"
+    },
+    {
+      "id": "hiv1981", "chapter": "c9", "year0": 1981, "year1": 2023,
+      "lon": 15.30, "lat": -4.30, "place": "全球（源头：1920s 金沙萨）", "disease": "HIV / 艾滋病",
+      "family": "modern", "deaths_lo": 42000000, "deaths": "累计约 4,200 万",
+      "pop": null,
+      "grade": "A", "scope": "global",
+      "caption": "病毒源头可追到 1920 年代的金沙萨。它没有大暴发，只有一条四十年的长尾 —— 长尾加起来比任何一次尖峰都长。"
+    },
+    {
+      "id": "sars2003", "chapter": "c9", "year0": 2002, "year1": 2003,
+      "lon": 113.30, "lat": 23.10, "place": "中国 · 广东 → 全球", "disease": "SARS",
+      "family": "modern", "deaths_lo": 774, "deaths": "774（全球）",
+      "pop": null,
+      "grade": "A",
+      "caption": "唯一被现代公卫彻底「掐断」的新发大疫：隔离、追踪、测体温。代价是 8,000 例病例和一次全球恐慌。"
+    },
+    {
+      "id": "h1n12009", "chapter": "c9", "year0": 2009, "year1": 2010,
+      "lon": -99.10, "lat": 19.40, "place": "墨西哥 / 美国 → 全球", "disease": "流感 H1N1pdm",
+      "family": "flu", "deaths_lo": 150000, "deaths": "15 万 – 57 万",
+      "pop": null,
+      "grade": "B",
+      "caption": "1918 毒株的「曾孙」：它在人群里消失了 39 年，却一直在猪群里循环。「大流行」常常不是新病，是老病的重新组合。",
+      "route": [[-74.00, 40.70, 0.45], [-0.13, 51.51, 0.75]]
+    },
+    {
+      "id": "ebola2014", "chapter": "c9", "year0": 2014, "year1": 2016,
+      "lon": -10.70, "lat": 8.50, "place": "几内亚 / 塞拉利昂 / 利比里亚", "disease": "埃博拉",
+      "family": "modern", "deaths_lo": 11300, "deaths": "约 1.1 万",
+      "pop": null,
+      "grade": "A",
+      "caption": "埃博拉 1976 年就出现了，四十年都只在乡村小规模暴发。这一次成了大疫 —— 因为病毒进了城，而医疗系统是空的。"
+    },
+    {
+      "id": "covid2019", "chapter": "c9", "year0": 2019, "year1": 2023,
+      "lon": 114.30, "lat": 30.60, "place": "全球 · 武汉", "disease": "COVID-19",
+      "family": "modern", "deaths_lo": 7000000, "deaths": "官方约 700 万；超额死亡 1,500 万 – 2,000 万",
+      "share": {"deaths": 15000000, "world": 7872000000},
+      "grade": "B", "scope": "global",
+      "caption": "第一次「实时全球直播」的大流行，也是第一次 mRNA 疫苗的大规模应用。死者以老年人为主 —— 死亡数相近 1918，社会冲击完全不同。"
+    },
+    {
+      "id": "today", "chapter": "c9", "year0": 2023, "year1": 2023,
+      "lon": 20.00, "lat": 8.00, "place": "全世界 · 每年仍在发生", "disease": "基线杀手：结核 · 疟疾 · 麻疹",
+      "family": "other", "deaths_lo": 2000000, "deaths": "每年约 200 万",
+      "pop": null,
+      "grade": "A", "scope": "global",
+      "caption": "2023 年：结核 125 万死、疟疾约 60 万死、麻疹 10 余万死。它们不制造事件，只制造基线 —— 而基线一直比尖峰杀得多。"
+    }
+  ]
+}
